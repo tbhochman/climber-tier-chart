@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-01",
+  "generated_at": "2026-12-02",
   "source": "climbing-history.org (per-climber ascents API)",
   "current_window": {
     "years": 3,
@@ -16,8 +16,8 @@
   "flash_multiplier": 1.0,
   "leaderboard_size": 30,
   "totals": {
-    "climbers": 227,
-    "sends": 4428
+    "climbers": 236,
+    "sends": 4609
   },
   "leaderboards": {
     "sport": {
@@ -25,12 +25,12 @@
         {
           "name": "Adam Ondra",
           "climbing_history_id": 467,
-          "score": 186.37,
-          "redpoint_score": 181.25,
+          "score": 199.32,
+          "redpoint_score": 194.2,
           "flash_score": 5.12,
           "scoring_send_count": 10,
           "scoring_flash_count": 5,
-          "total_qualifying_sends": 27,
+          "total_qualifying_sends": 28,
           "total_qualifying_flashes": 30,
           "hardest_send": {
             "route": "Silence",
@@ -57,6 +57,15 @@
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 465
+            },
+            {
+              "discipline": "sport",
+              "route": "Huga Chaga",
+              "grade": "9b+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 8690
             },
             {
               "discipline": "sport",
@@ -129,15 +138,6 @@
               "style": "redpoint",
               "fa": false,
               "climbing_history_climb_id": 678
-            },
-            {
-              "discipline": "sport",
-              "route": "Taurus",
-              "grade": "9b",
-              "year": 2021,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 1737
             },
             {
               "discipline": "sport",
@@ -399,21 +399,21 @@
             },
             {
               "discipline": "sport",
-              "route": "Vidra la Vida",
-              "grade": "9b",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 5308
-            },
-            {
-              "discipline": "sport",
               "route": "El Gran Cabrón",
               "grade": "9b",
               "year": 2026,
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 4716
+            },
+            {
+              "discipline": "sport",
+              "route": "Vidra la Vida",
+              "grade": "9b",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 5308
             },
             {
               "discipline": "sport",
@@ -713,7 +713,7 @@
           "flash_score": 3.7,
           "scoring_send_count": 10,
           "scoring_flash_count": 5,
-          "total_qualifying_sends": 14,
+          "total_qualifying_sends": 15,
           "total_qualifying_flashes": 12,
           "hardest_send": {
             "route": "Change",
@@ -779,6 +779,15 @@
             },
             {
               "discipline": "sport",
+              "route": "Artaburu",
+              "grade": "9b",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1572
+            },
+            {
+              "discipline": "sport",
               "route": "Tuareg Blanco",
               "grade": "9b",
               "year": 2025,
@@ -812,15 +821,6 @@
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 1991
-            },
-            {
-              "discipline": "sport",
-              "route": "The Full Journey",
-              "grade": "9b",
-              "year": 2022,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 2117
             },
             {
               "discipline": "sport",
@@ -873,12 +873,12 @@
         {
           "name": "Sean Bailey",
           "climbing_history_id": 980,
-          "score": 77.69,
-          "redpoint_score": 77.69,
+          "score": 97.11,
+          "redpoint_score": 97.11,
           "flash_score": 0,
-          "scoring_send_count": 2,
+          "scoring_send_count": 3,
           "scoring_flash_count": 0,
-          "total_qualifying_sends": 2,
+          "total_qualifying_sends": 3,
           "total_qualifying_flashes": 0,
           "hardest_send": {
             "route": "Duality of Man",
@@ -898,6 +898,15 @@
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 5175
+            },
+            {
+              "discipline": "sport",
+              "route": "Wonka Vision",
+              "grade": "9b+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 2993
             },
             {
               "discipline": "sport",
@@ -1150,21 +1159,21 @@
             },
             {
               "discipline": "sport",
-              "route": "Delincuente Natural (extension)",
-              "grade": "9b",
-              "year": 2022,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 482
-            },
-            {
-              "discipline": "sport",
               "route": "El Picacho",
               "grade": "9b",
               "year": 2022,
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 3111
+            },
+            {
+              "discipline": "sport",
+              "route": "Delincuente Natural (extension)",
+              "grade": "9b",
+              "year": 2022,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 482
             },
             {
               "discipline": "sport",
@@ -1652,6 +1661,47 @@
           "rank": 19
         },
         {
+          "name": "Alex Garriga",
+          "climbing_history_id": 1572,
+          "score": 12.94,
+          "redpoint_score": 12.94,
+          "flash_score": 0,
+          "scoring_send_count": 2,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 2,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "La Vie",
+            "grade": "9b",
+            "year": 2026,
+            "fa": false,
+            "style": "redpoint",
+            "discipline": "sport"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "sport",
+              "route": "La Vie",
+              "grade": "9b",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 2011
+            },
+            {
+              "discipline": "sport",
+              "route": "La Planta de Shiva",
+              "grade": "9b",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 492
+            }
+          ],
+          "rank": 20
+        },
+        {
           "name": "Angela Eiter",
           "climbing_history_id": 517,
           "score": 12.94,
@@ -1690,7 +1740,7 @@
               "climbing_history_climb_id": 492
             }
           ],
-          "rank": 20
+          "rank": 21
         },
         {
           "name": "Enrique Beltrán Blasco",
@@ -1731,7 +1781,7 @@
               "climbing_history_climb_id": 3111
             }
           ],
-          "rank": 21
+          "rank": 22
         },
         {
           "name": "Felipe Camargo",
@@ -1772,7 +1822,7 @@
               "climbing_history_climb_id": 564
             }
           ],
-          "rank": 22
+          "rank": 23
         },
         {
           "name": "Filip Schenk",
@@ -1838,7 +1888,7 @@
               "climbing_history_climb_id": 78
             }
           ],
-          "rank": 23
+          "rank": 24
         },
         {
           "name": "Giovanni Placci",
@@ -1895,7 +1945,7 @@
               "climbing_history_climb_id": 7663
             }
           ],
-          "rank": 24
+          "rank": 25
         },
         {
           "name": "Domen Škofic",
@@ -1943,7 +1993,7 @@
               "climbing_history_climb_id": 3749
             }
           ],
-          "rank": 25
+          "rank": 26
         },
         {
           "name": "Piotr Schab",
@@ -1991,7 +2041,39 @@
               "climbing_history_climb_id": 2376
             }
           ],
-          "rank": 26
+          "rank": 27
+        },
+        {
+          "name": "Ainhize Belar",
+          "climbing_history_id": 1590,
+          "score": 6.47,
+          "redpoint_score": 6.47,
+          "flash_score": 0,
+          "scoring_send_count": 1,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 1,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "La Planta de Shiva",
+            "grade": "9b",
+            "year": 2026,
+            "fa": false,
+            "style": "redpoint",
+            "discipline": "sport"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "sport",
+              "route": "La Planta de Shiva",
+              "grade": "9b",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 492
+            }
+          ],
+          "rank": 28
         },
         {
           "name": "Alberto Ginés López",
@@ -2023,7 +2105,7 @@
               "climbing_history_climb_id": 564
             }
           ],
-          "rank": 27
+          "rank": 29
         },
         {
           "name": "Alessandro Zeni",
@@ -2053,70 +2135,6 @@
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 481
-            }
-          ],
-          "rank": 28
-        },
-        {
-          "name": "Alex Garriga",
-          "climbing_history_id": 1572,
-          "score": 6.47,
-          "redpoint_score": 6.47,
-          "flash_score": 0,
-          "scoring_send_count": 1,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 1,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "La Vie",
-            "grade": "9b",
-            "year": 2026,
-            "fa": false,
-            "style": "redpoint",
-            "discipline": "sport"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "sport",
-              "route": "La Vie",
-              "grade": "9b",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 2011
-            }
-          ],
-          "rank": 29
-        },
-        {
-          "name": "Alexander Feichter",
-          "climbing_history_id": 978,
-          "score": 6.47,
-          "redpoint_score": 6.47,
-          "flash_score": 0,
-          "scoring_send_count": 1,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 1,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "The Lord of Darkness",
-            "grade": "9b",
-            "year": 2022,
-            "fa": true,
-            "style": "redpoint",
-            "discipline": "sport"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "sport",
-              "route": "The Lord of Darkness",
-              "grade": "9b",
-              "year": 2022,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 3110
             }
           ],
           "rank": 30
@@ -2340,21 +2358,21 @@
             },
             {
               "discipline": "sport",
-              "route": "Vidra la Vida",
-              "grade": "9b",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 5308
-            },
-            {
-              "discipline": "sport",
               "route": "El Gran Cabrón",
               "grade": "9b",
               "year": 2026,
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 4716
+            },
+            {
+              "discipline": "sport",
+              "route": "Vidra la Vida",
+              "grade": "9b",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 5308
             },
             {
               "discipline": "sport",
@@ -2416,12 +2434,12 @@
         {
           "name": "Sean Bailey",
           "climbing_history_id": 980,
-          "score": 58.27,
-          "redpoint_score": 58.27,
+          "score": 77.69,
+          "redpoint_score": 77.69,
           "flash_score": 0,
-          "scoring_send_count": 1,
+          "scoring_send_count": 2,
           "scoring_flash_count": 0,
-          "total_qualifying_sends": 1,
+          "total_qualifying_sends": 2,
           "total_qualifying_flashes": 0,
           "hardest_send": {
             "route": "Duality of Man",
@@ -2441,6 +2459,15 @@
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 5175
+            },
+            {
+              "discipline": "sport",
+              "route": "Wonka Vision",
+              "grade": "9b+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 2993
             }
           ],
           "rank": 4
@@ -2448,12 +2475,12 @@
         {
           "name": "Alex Megos",
           "climbing_history_id": 472,
-          "score": 53.75,
-          "redpoint_score": 51.77,
+          "score": 60.22,
+          "redpoint_score": 58.24,
           "flash_score": 1.98,
-          "scoring_send_count": 6,
+          "scoring_send_count": 7,
           "scoring_flash_count": 4,
-          "total_qualifying_sends": 6,
+          "total_qualifying_sends": 7,
           "total_qualifying_flashes": 4,
           "hardest_send": {
             "route": "Change",
@@ -2498,6 +2525,15 @@
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 8459
+            },
+            {
+              "discipline": "sport",
+              "route": "Artaburu",
+              "grade": "9b",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1572
             },
             {
               "discipline": "sport",
@@ -2634,6 +2670,72 @@
           "rank": 6
         },
         {
+          "name": "Adam Ondra",
+          "climbing_history_id": 467,
+          "score": 27.37,
+          "redpoint_score": 25.89,
+          "flash_score": 1.48,
+          "scoring_send_count": 2,
+          "scoring_flash_count": 2,
+          "total_qualifying_sends": 2,
+          "total_qualifying_flashes": 2,
+          "hardest_send": {
+            "route": "Huga Chaga",
+            "grade": "9b+",
+            "year": 2026,
+            "fa": true,
+            "style": "redpoint",
+            "discipline": "sport"
+          },
+          "hardest_flash": {
+            "route": "Peščena Ura",
+            "grade": "9a",
+            "year": 2023,
+            "fa": false,
+            "style": "flash",
+            "discipline": "sport"
+          },
+          "scoring_sends": [
+            {
+              "discipline": "sport",
+              "route": "Huga Chaga",
+              "grade": "9b+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 8690
+            },
+            {
+              "discipline": "sport",
+              "route": "B je to!",
+              "grade": "9b",
+              "year": 2023,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 2757
+            },
+            {
+              "discipline": "sport",
+              "route": "Peščena Ura",
+              "grade": "9a",
+              "year": 2023,
+              "style": "flash",
+              "fa": false,
+              "climbing_history_climb_id": 2810
+            },
+            {
+              "discipline": "sport",
+              "route": "El Gran Bellanco",
+              "grade": "9a",
+              "year": 2023,
+              "style": "onsight",
+              "fa": false,
+              "climbing_history_climb_id": 2838
+            }
+          ],
+          "rank": 7
+        },
+        {
           "name": "Jules Marchaland",
           "climbing_history_id": 1547,
           "score": 25.89,
@@ -2672,7 +2774,7 @@
               "climbing_history_climb_id": 5170
             }
           ],
-          "rank": 7
+          "rank": 8
         },
         {
           "name": "Yannick Flohé",
@@ -2713,7 +2815,7 @@
               "climbing_history_climb_id": 1991
             }
           ],
-          "rank": 8
+          "rank": 9
         },
         {
           "name": "Jonathan Siegrist",
@@ -2772,7 +2874,7 @@
               "climbing_history_climb_id": 502
             }
           ],
-          "rank": 9
+          "rank": 10
         },
         {
           "name": "Loïc Zehani",
@@ -2831,7 +2933,7 @@
               "climbing_history_climb_id": 2800
             }
           ],
-          "rank": 10
+          "rank": 11
         },
         {
           "name": "Laura Rogora",
@@ -2897,7 +2999,7 @@
               "climbing_history_climb_id": 923
             }
           ],
-          "rank": 11
+          "rank": 12
         },
         {
           "name": "Janja Garnbret",
@@ -2945,7 +3047,7 @@
               "climbing_history_climb_id": 6304
             }
           ],
-          "rank": 12
+          "rank": 13
         },
         {
           "name": "Brooke Raboutou",
@@ -2977,7 +3079,7 @@
               "climbing_history_climb_id": 2384
             }
           ],
-          "rank": 13
+          "rank": 14
         },
         {
           "name": "Leo Bøe",
@@ -3009,7 +3111,7 @@
               "climbing_history_climb_id": 469
             }
           ],
-          "rank": 14
+          "rank": 15
         },
         {
           "name": "Will Bosi",
@@ -3041,7 +3143,48 @@
               "climbing_history_climb_id": 2384
             }
           ],
-          "rank": 15
+          "rank": 16
+        },
+        {
+          "name": "Alex Garriga",
+          "climbing_history_id": 1572,
+          "score": 12.94,
+          "redpoint_score": 12.94,
+          "flash_score": 0,
+          "scoring_send_count": 2,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 2,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "La Vie",
+            "grade": "9b",
+            "year": 2026,
+            "fa": false,
+            "style": "redpoint",
+            "discipline": "sport"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "sport",
+              "route": "La Vie",
+              "grade": "9b",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 2011
+            },
+            {
+              "discipline": "sport",
+              "route": "La Planta de Shiva",
+              "grade": "9b",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 492
+            }
+          ],
+          "rank": 17
         },
         {
           "name": "Enrique Beltrán Blasco",
@@ -3082,7 +3225,7 @@
               "climbing_history_climb_id": 3111
             }
           ],
-          "rank": 16
+          "rank": 18
         },
         {
           "name": "Jonatan Flor",
@@ -3123,7 +3266,7 @@
               "climbing_history_climb_id": 6388
             }
           ],
-          "rank": 17
+          "rank": 19
         },
         {
           "name": "Filip Schenk",
@@ -3189,64 +3332,7 @@
               "climbing_history_climb_id": 78
             }
           ],
-          "rank": 18
-        },
-        {
-          "name": "Adam Ondra",
-          "climbing_history_id": 467,
-          "score": 7.95,
-          "redpoint_score": 6.47,
-          "flash_score": 1.48,
-          "scoring_send_count": 1,
-          "scoring_flash_count": 2,
-          "total_qualifying_sends": 1,
-          "total_qualifying_flashes": 2,
-          "hardest_send": {
-            "route": "B je to!",
-            "grade": "9b",
-            "year": 2023,
-            "fa": true,
-            "style": "redpoint",
-            "discipline": "sport"
-          },
-          "hardest_flash": {
-            "route": "Peščena Ura",
-            "grade": "9a",
-            "year": 2023,
-            "fa": false,
-            "style": "flash",
-            "discipline": "sport"
-          },
-          "scoring_sends": [
-            {
-              "discipline": "sport",
-              "route": "B je to!",
-              "grade": "9b",
-              "year": 2023,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 2757
-            },
-            {
-              "discipline": "sport",
-              "route": "Peščena Ura",
-              "grade": "9a",
-              "year": 2023,
-              "style": "flash",
-              "fa": false,
-              "climbing_history_climb_id": 2810
-            },
-            {
-              "discipline": "sport",
-              "route": "El Gran Bellanco",
-              "grade": "9a",
-              "year": 2023,
-              "style": "onsight",
-              "fa": false,
-              "climbing_history_climb_id": 2838
-            }
-          ],
-          "rank": 19
+          "rank": 20
         },
         {
           "name": "Giovanni Placci",
@@ -3303,7 +3389,39 @@
               "climbing_history_climb_id": 7663
             }
           ],
-          "rank": 20
+          "rank": 21
+        },
+        {
+          "name": "Ainhize Belar",
+          "climbing_history_id": 1590,
+          "score": 6.47,
+          "redpoint_score": 6.47,
+          "flash_score": 0,
+          "scoring_send_count": 1,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 1,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "La Planta de Shiva",
+            "grade": "9b",
+            "year": 2026,
+            "fa": false,
+            "style": "redpoint",
+            "discipline": "sport"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "sport",
+              "route": "La Planta de Shiva",
+              "grade": "9b",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 492
+            }
+          ],
+          "rank": 22
         },
         {
           "name": "Alberto Ginés López",
@@ -3335,39 +3453,7 @@
               "climbing_history_climb_id": 564
             }
           ],
-          "rank": 21
-        },
-        {
-          "name": "Alex Garriga",
-          "climbing_history_id": 1572,
-          "score": 6.47,
-          "redpoint_score": 6.47,
-          "flash_score": 0,
-          "scoring_send_count": 1,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 1,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "La Vie",
-            "grade": "9b",
-            "year": 2026,
-            "fa": false,
-            "style": "redpoint",
-            "discipline": "sport"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "sport",
-              "route": "La Vie",
-              "grade": "9b",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 2011
-            }
-          ],
-          "rank": 22
+          "rank": 23
         },
         {
           "name": "Anak Verhoeven",
@@ -3399,7 +3485,7 @@
               "climbing_history_climb_id": 492
             }
           ],
-          "rank": 23
+          "rank": 24
         },
         {
           "name": "Buster Martin",
@@ -3431,7 +3517,7 @@
               "climbing_history_climb_id": 2117
             }
           ],
-          "rank": 24
+          "rank": 25
         },
         {
           "name": "Cameron Hörst",
@@ -3463,7 +3549,7 @@
               "climbing_history_climb_id": 7853
             }
           ],
-          "rank": 25
+          "rank": 26
         },
         {
           "name": "Chris Sharma",
@@ -3495,7 +3581,7 @@
               "climbing_history_climb_id": 2449
             }
           ],
-          "rank": 26
+          "rank": 27
         },
         {
           "name": "Christian Leitner",
@@ -3527,7 +3613,7 @@
               "climbing_history_climb_id": 8628
             }
           ],
-          "rank": 27
+          "rank": 28
         },
         {
           "name": "Cédric Lachat",
@@ -3559,43 +3645,11 @@
               "climbing_history_climb_id": 2541
             }
           ],
-          "rank": 28
+          "rank": 29
         },
         {
           "name": "Domen Škofic",
           "climbing_history_id": 1085,
-          "score": 6.47,
-          "redpoint_score": 6.47,
-          "flash_score": 0,
-          "scoring_send_count": 1,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 1,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "Move",
-            "grade": "9b",
-            "year": 2025,
-            "fa": false,
-            "style": "redpoint",
-            "discipline": "sport"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "sport",
-              "route": "Move",
-              "grade": "9b",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 474
-            }
-          ],
-          "rank": 29
-        },
-        {
-          "name": "Dylan Chuat",
-          "climbing_history_id": 1158,
           "score": 6.47,
           "redpoint_score": 6.47,
           "flash_score": 0,
@@ -3629,6 +3683,135 @@
     },
     "boulder": {
       "all_time": [
+        {
+          "name": "Aidan Roberts",
+          "climbing_history_id": 227,
+          "score": 227.0,
+          "redpoint_score": 225.0,
+          "flash_score": 2.0,
+          "scoring_send_count": 9,
+          "scoring_flash_count": 2,
+          "total_qualifying_sends": 9,
+          "total_qualifying_flashes": 2,
+          "hardest_send": {
+            "route": "The Nth Degree",
+            "grade": "9A+",
+            "year": 2026,
+            "fa": true,
+            "style": "redpoint",
+            "discipline": "boulder"
+          },
+          "hardest_flash": {
+            "route": "Bügeleisen",
+            "grade": "8B+",
+            "year": 2025,
+            "fa": false,
+            "style": "flash",
+            "discipline": "boulder"
+          },
+          "scoring_sends": [
+            {
+              "discipline": "boulder",
+              "route": "The Nth Degree",
+              "grade": "9A+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 6440
+            },
+            {
+              "discipline": "boulder",
+              "route": "Mistillery",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 7059
+            },
+            {
+              "discipline": "boulder",
+              "route": "Spots of Time",
+              "grade": "9A",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 2862
+            },
+            {
+              "discipline": "boulder",
+              "route": "Arrival of the Birds",
+              "grade": "9A",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 2596
+            },
+            {
+              "discipline": "boulder",
+              "route": "Alphane",
+              "grade": "9A",
+              "year": 2022,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1919
+            },
+            {
+              "discipline": "boulder",
+              "route": "The Dark Side",
+              "grade": "8C+",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 2977
+            },
+            {
+              "discipline": "boulder",
+              "route": "Isles of Wonder SDS",
+              "grade": "8C+",
+              "year": 2022,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 1989
+            },
+            {
+              "discipline": "boulder",
+              "route": "Vecchio Leone SDS",
+              "grade": "8C+",
+              "year": 2022,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 2194
+            },
+            {
+              "discipline": "boulder",
+              "route": "Superpowers",
+              "grade": "8C+",
+              "year": 2020,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 101
+            },
+            {
+              "discipline": "boulder",
+              "route": "Bügeleisen",
+              "grade": "8B+",
+              "year": 2025,
+              "style": "flash",
+              "fa": false,
+              "climbing_history_climb_id": 684
+            },
+            {
+              "discipline": "boulder",
+              "route": "Momentum",
+              "grade": "8B+",
+              "year": 2023,
+              "style": "flash",
+              "fa": false,
+              "climbing_history_climb_id": 2454
+            }
+          ],
+          "rank": 1
+        },
         {
           "name": "Will Bosi",
           "climbing_history_id": 132,
@@ -3783,7 +3966,7 @@
               "climbing_history_climb_id": 1881
             }
           ],
-          "rank": 1
+          "rank": 2
         },
         {
           "name": "Simon Lorenzi",
@@ -3903,7 +4086,7 @@
               "climbing_history_climb_id": 2033
             }
           ],
-          "rank": 2
+          "rank": 3
         },
         {
           "name": "Elias Iagnemma",
@@ -3980,7 +4163,7 @@
               "climbing_history_climb_id": 550
             }
           ],
-          "rank": 3
+          "rank": 4
         },
         {
           "name": "Adam Ondra",
@@ -3991,7 +4174,7 @@
           "scoring_send_count": 6,
           "scoring_flash_count": 5,
           "total_qualifying_sends": 6,
-          "total_qualifying_flashes": 12,
+          "total_qualifying_flashes": 11,
           "hardest_send": {
             "route": "Exodia",
             "grade": "9A+",
@@ -4109,7 +4292,7 @@
               "climbing_history_climb_id": 1768
             }
           ],
-          "rank": 4
+          "rank": 5
         },
         {
           "name": "Zach Galla",
@@ -4213,7 +4396,7 @@
               "climbing_history_climb_id": 1285
             }
           ],
-          "rank": 5
+          "rank": 6
         },
         {
           "name": "Shawn Raboutou",
@@ -4326,7 +4509,7 @@
               "climbing_history_climb_id": 850
             }
           ],
-          "rank": 6
+          "rank": 7
         },
         {
           "name": "Jakob Schubert",
@@ -4455,117 +4638,6 @@
               "climbing_history_climb_id": 556
             }
           ],
-          "rank": 7
-        },
-        {
-          "name": "Aidan Roberts",
-          "climbing_history_id": 227,
-          "score": 119.0,
-          "redpoint_score": 117.0,
-          "flash_score": 2.0,
-          "scoring_send_count": 7,
-          "scoring_flash_count": 2,
-          "total_qualifying_sends": 7,
-          "total_qualifying_flashes": 2,
-          "hardest_send": {
-            "route": "Spots of Time",
-            "grade": "9A",
-            "year": 2024,
-            "fa": true,
-            "style": "redpoint",
-            "discipline": "boulder"
-          },
-          "hardest_flash": {
-            "route": "Bügeleisen",
-            "grade": "8B+",
-            "year": 2025,
-            "fa": false,
-            "style": "flash",
-            "discipline": "boulder"
-          },
-          "scoring_sends": [
-            {
-              "discipline": "boulder",
-              "route": "Spots of Time",
-              "grade": "9A",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 2862
-            },
-            {
-              "discipline": "boulder",
-              "route": "Arrival of the Birds",
-              "grade": "9A",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 2596
-            },
-            {
-              "discipline": "boulder",
-              "route": "Alphane",
-              "grade": "9A",
-              "year": 2022,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1919
-            },
-            {
-              "discipline": "boulder",
-              "route": "The Dark Side",
-              "grade": "8C+",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 2977
-            },
-            {
-              "discipline": "boulder",
-              "route": "Isles of Wonder SDS",
-              "grade": "8C+",
-              "year": 2022,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 1989
-            },
-            {
-              "discipline": "boulder",
-              "route": "Vecchio Leone SDS",
-              "grade": "8C+",
-              "year": 2022,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 2194
-            },
-            {
-              "discipline": "boulder",
-              "route": "Superpowers",
-              "grade": "8C+",
-              "year": 2020,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 101
-            },
-            {
-              "discipline": "boulder",
-              "route": "Bügeleisen",
-              "grade": "8B+",
-              "year": 2025,
-              "style": "flash",
-              "fa": false,
-              "climbing_history_climb_id": 684
-            },
-            {
-              "discipline": "boulder",
-              "route": "Momentum",
-              "grade": "8B+",
-              "year": 2023,
-              "style": "flash",
-              "fa": false,
-              "climbing_history_climb_id": 2454
-            }
-          ],
           "rank": 8
         },
         {
@@ -4669,7 +4741,7 @@
             },
             {
               "discipline": "boulder",
-              "route": "The Ice Knife SDS",
+              "route": "The Ice Knife sit",
               "grade": "8C+",
               "year": 2013,
               "style": "redpoint",
@@ -4800,6 +4872,101 @@
           "rank": 10
         },
         {
+          "name": "Ryuichi Murai",
+          "climbing_history_id": 673,
+          "score": 108.0,
+          "redpoint_score": 108.0,
+          "flash_score": 0,
+          "scoring_send_count": 8,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 8,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "Alphane",
+            "grade": "9A",
+            "year": 2026,
+            "fa": false,
+            "style": "redpoint",
+            "discipline": "boulder"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "boulder",
+              "route": "Alphane",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1919
+            },
+            {
+              "discipline": "boulder",
+              "route": "Return of the Sleepwalker",
+              "grade": "9A",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1116
+            },
+            {
+              "discipline": "boulder",
+              "route": "Off the Wagon Low",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 830
+            },
+            {
+              "discipline": "boulder",
+              "route": "Return of the Dreamtime",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 2380
+            },
+            {
+              "discipline": "boulder",
+              "route": "Livin' Large",
+              "grade": "8C+",
+              "year": 2023,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 850
+            },
+            {
+              "discipline": "boulder",
+              "route": "Nexus",
+              "grade": "8C+",
+              "year": 2021,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 1535
+            },
+            {
+              "discipline": "boulder",
+              "route": "Floatin",
+              "grade": "8C+",
+              "year": 2021,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 1691
+            },
+            {
+              "discipline": "boulder",
+              "route": "United",
+              "grade": "8C+",
+              "year": 2019,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 832
+            }
+          ],
+          "rank": 11
+        },
+        {
           "name": "Sean Bailey",
           "climbing_history_id": 980,
           "score": 108.0,
@@ -4874,7 +5041,84 @@
               "climbing_history_climb_id": 1285
             }
           ],
-          "rank": 11
+          "rank": 12
+        },
+        {
+          "name": "Ritsu Kayotani",
+          "climbing_history_id": 2809,
+          "score": 90.0,
+          "redpoint_score": 90.0,
+          "flash_score": 0,
+          "scoring_send_count": 6,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 6,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "No One Mourns the Wicked",
+            "grade": "9A",
+            "year": 2026,
+            "fa": false,
+            "style": "redpoint",
+            "discipline": "boulder"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "boulder",
+              "route": "No One Mourns the Wicked",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 4158
+            },
+            {
+              "discipline": "boulder",
+              "route": "Return of the Sleepwalker",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1116
+            },
+            {
+              "discipline": "boulder",
+              "route": "Tanpopo",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 7284
+            },
+            {
+              "discipline": "boulder",
+              "route": "Nayuta",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1961
+            },
+            {
+              "discipline": "boulder",
+              "route": "Nexus",
+              "grade": "8C+",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1535
+            },
+            {
+              "discipline": "boulder",
+              "route": "Floatin",
+              "grade": "8C+",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1691
+            }
+          ],
+          "rank": 13
         },
         {
           "name": "Sungsu Lee",
@@ -4951,7 +5195,7 @@
               "climbing_history_climb_id": 1151
             }
           ],
-          "rank": 12
+          "rank": 14
         },
         {
           "name": "Hamish McArthur",
@@ -5026,7 +5270,7 @@
               "climbing_history_climb_id": 2358
             }
           ],
-          "rank": 13
+          "rank": 15
         },
         {
           "name": "Drew Ruana",
@@ -5077,7 +5321,7 @@
             },
             {
               "discipline": "boulder",
-              "route": "The Ice Knife SDS",
+              "route": "The Ice Knife sit",
               "grade": "8C+",
               "year": 2022,
               "style": "redpoint",
@@ -5121,7 +5365,7 @@
               "climbing_history_climb_id": 1091
             }
           ],
-          "rank": 14
+          "rank": 16
         },
         {
           "name": "Matt Fultz",
@@ -5216,7 +5460,7 @@
               "climbing_history_climb_id": 580
             }
           ],
-          "rank": 15
+          "rank": 17
         },
         {
           "name": "Yannick Flohé",
@@ -5307,142 +5551,6 @@
               "style": "flash",
               "fa": false,
               "climbing_history_climb_id": 841
-            }
-          ],
-          "rank": 16
-        },
-        {
-          "name": "Ritsu Kayotani",
-          "climbing_history_id": 2809,
-          "score": 63.0,
-          "redpoint_score": 63.0,
-          "flash_score": 0,
-          "scoring_send_count": 5,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 5,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "No One Mourns the Wicked",
-            "grade": "9A",
-            "year": 2026,
-            "fa": false,
-            "style": "redpoint",
-            "discipline": "boulder"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "boulder",
-              "route": "No One Mourns the Wicked",
-              "grade": "9A",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 4158
-            },
-            {
-              "discipline": "boulder",
-              "route": "Tanpopo",
-              "grade": "8C+",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 7284
-            },
-            {
-              "discipline": "boulder",
-              "route": "Nayuta",
-              "grade": "8C+",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1961
-            },
-            {
-              "discipline": "boulder",
-              "route": "Nexus",
-              "grade": "8C+",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1535
-            },
-            {
-              "discipline": "boulder",
-              "route": "Floatin",
-              "grade": "8C+",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1691
-            }
-          ],
-          "rank": 17
-        },
-        {
-          "name": "Ryuichi Murai",
-          "climbing_history_id": 673,
-          "score": 63.0,
-          "redpoint_score": 63.0,
-          "flash_score": 0,
-          "scoring_send_count": 5,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 5,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "Return of the Sleepwalker",
-            "grade": "9A",
-            "year": 2025,
-            "fa": false,
-            "style": "redpoint",
-            "discipline": "boulder"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "boulder",
-              "route": "Return of the Sleepwalker",
-              "grade": "9A",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1116
-            },
-            {
-              "discipline": "boulder",
-              "route": "Livin' Large",
-              "grade": "8C+",
-              "year": 2023,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 850
-            },
-            {
-              "discipline": "boulder",
-              "route": "Nexus",
-              "grade": "8C+",
-              "year": 2021,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 1535
-            },
-            {
-              "discipline": "boulder",
-              "route": "Floatin",
-              "grade": "8C+",
-              "year": 2021,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 1691
-            },
-            {
-              "discipline": "boulder",
-              "route": "United",
-              "grade": "8C+",
-              "year": 2019,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 832
             }
           ],
           "rank": 18
@@ -5571,21 +5679,21 @@
             },
             {
               "discipline": "boulder",
-              "route": "Hypothèse (assis)",
-              "grade": "8C+",
-              "year": 2019,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 1549
-            },
-            {
-              "discipline": "boulder",
               "route": "No Kpote Only",
               "grade": "8C+",
               "year": 2019,
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 827
+            },
+            {
+              "discipline": "boulder",
+              "route": "Hypothèse (assis)",
+              "grade": "8C+",
+              "year": 2019,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 1549
             },
             {
               "discipline": "boulder",
@@ -6208,6 +6316,99 @@
       ],
       "current": [
         {
+          "name": "Aidan Roberts",
+          "climbing_history_id": 227,
+          "score": 173.0,
+          "redpoint_score": 171.0,
+          "flash_score": 2.0,
+          "scoring_send_count": 5,
+          "scoring_flash_count": 2,
+          "total_qualifying_sends": 5,
+          "total_qualifying_flashes": 2,
+          "hardest_send": {
+            "route": "The Nth Degree",
+            "grade": "9A+",
+            "year": 2026,
+            "fa": true,
+            "style": "redpoint",
+            "discipline": "boulder"
+          },
+          "hardest_flash": {
+            "route": "Bügeleisen",
+            "grade": "8B+",
+            "year": 2025,
+            "fa": false,
+            "style": "flash",
+            "discipline": "boulder"
+          },
+          "scoring_sends": [
+            {
+              "discipline": "boulder",
+              "route": "The Nth Degree",
+              "grade": "9A+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 6440
+            },
+            {
+              "discipline": "boulder",
+              "route": "Mistillery",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 7059
+            },
+            {
+              "discipline": "boulder",
+              "route": "Spots of Time",
+              "grade": "9A",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 2862
+            },
+            {
+              "discipline": "boulder",
+              "route": "Arrival of the Birds",
+              "grade": "9A",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 2596
+            },
+            {
+              "discipline": "boulder",
+              "route": "The Dark Side",
+              "grade": "8C+",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 2977
+            },
+            {
+              "discipline": "boulder",
+              "route": "Bügeleisen",
+              "grade": "8B+",
+              "year": 2025,
+              "style": "flash",
+              "fa": false,
+              "climbing_history_climb_id": 684
+            },
+            {
+              "discipline": "boulder",
+              "route": "Momentum",
+              "grade": "8B+",
+              "year": 2023,
+              "style": "flash",
+              "fa": false,
+              "climbing_history_climb_id": 2454
+            }
+          ],
+          "rank": 1
+        },
+        {
           "name": "Elias Iagnemma",
           "climbing_history_id": 913,
           "score": 144.0,
@@ -6264,7 +6465,7 @@
               "climbing_history_climb_id": 1132
             }
           ],
-          "rank": 1
+          "rank": 2
         },
         {
           "name": "Will Bosi",
@@ -6384,7 +6585,7 @@
               "climbing_history_climb_id": 2389
             }
           ],
-          "rank": 2
+          "rank": 3
         },
         {
           "name": "Zach Galla",
@@ -6479,7 +6680,7 @@
               "climbing_history_climb_id": 4334
             }
           ],
-          "rank": 3
+          "rank": 4
         },
         {
           "name": "Adam Ondra",
@@ -6490,7 +6691,7 @@
           "scoring_send_count": 2,
           "scoring_flash_count": 5,
           "total_qualifying_sends": 2,
-          "total_qualifying_flashes": 10,
+          "total_qualifying_flashes": 9,
           "hardest_send": {
             "route": "Exodia",
             "grade": "9A+",
@@ -6572,7 +6773,7 @@
               "climbing_history_climb_id": 1768
             }
           ],
-          "rank": 4
+          "rank": 5
         },
         {
           "name": "Jakob Schubert",
@@ -6674,7 +6875,7 @@
               "climbing_history_climb_id": 5220
             }
           ],
-          "rank": 5
+          "rank": 6
         },
         {
           "name": "Noah Wheeler",
@@ -6767,7 +6968,7 @@
               "climbing_history_climb_id": 3673
             }
           ],
-          "rank": 6
+          "rank": 7
         },
         {
           "name": "Sean Bailey",
@@ -6835,7 +7036,7 @@
               "climbing_history_climb_id": 1691
             }
           ],
-          "rank": 7
+          "rank": 8
         },
         {
           "name": "Simon Lorenzi",
@@ -6910,7 +7111,84 @@
               "climbing_history_climb_id": 2033
             }
           ],
-          "rank": 8
+          "rank": 9
+        },
+        {
+          "name": "Ritsu Kayotani",
+          "climbing_history_id": 2809,
+          "score": 90.0,
+          "redpoint_score": 90.0,
+          "flash_score": 0,
+          "scoring_send_count": 6,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 6,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "No One Mourns the Wicked",
+            "grade": "9A",
+            "year": 2026,
+            "fa": false,
+            "style": "redpoint",
+            "discipline": "boulder"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "boulder",
+              "route": "No One Mourns the Wicked",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 4158
+            },
+            {
+              "discipline": "boulder",
+              "route": "Return of the Sleepwalker",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1116
+            },
+            {
+              "discipline": "boulder",
+              "route": "Tanpopo",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 7284
+            },
+            {
+              "discipline": "boulder",
+              "route": "Nayuta",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1961
+            },
+            {
+              "discipline": "boulder",
+              "route": "Nexus",
+              "grade": "8C+",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1535
+            },
+            {
+              "discipline": "boulder",
+              "route": "Floatin",
+              "grade": "8C+",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1691
+            }
+          ],
+          "rank": 10
         },
         {
           "name": "Sungsu Lee",
@@ -6987,7 +7265,75 @@
               "climbing_history_climb_id": 1151
             }
           ],
-          "rank": 9
+          "rank": 11
+        },
+        {
+          "name": "Ryuichi Murai",
+          "climbing_history_id": 673,
+          "score": 81.0,
+          "redpoint_score": 81.0,
+          "flash_score": 0,
+          "scoring_send_count": 5,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 5,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "Alphane",
+            "grade": "9A",
+            "year": 2026,
+            "fa": false,
+            "style": "redpoint",
+            "discipline": "boulder"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "boulder",
+              "route": "Alphane",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1919
+            },
+            {
+              "discipline": "boulder",
+              "route": "Return of the Sleepwalker",
+              "grade": "9A",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1116
+            },
+            {
+              "discipline": "boulder",
+              "route": "Off the Wagon Low",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 830
+            },
+            {
+              "discipline": "boulder",
+              "route": "Return of the Dreamtime",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 2380
+            },
+            {
+              "discipline": "boulder",
+              "route": "Livin' Large",
+              "grade": "8C+",
+              "year": 2023,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 850
+            }
+          ],
+          "rank": 12
         },
         {
           "name": "Hamish McArthur",
@@ -7062,150 +7408,7 @@
               "climbing_history_climb_id": 2358
             }
           ],
-          "rank": 10
-        },
-        {
-          "name": "Aidan Roberts",
-          "climbing_history_id": 227,
-          "score": 65.0,
-          "redpoint_score": 63.0,
-          "flash_score": 2.0,
-          "scoring_send_count": 3,
-          "scoring_flash_count": 2,
-          "total_qualifying_sends": 3,
-          "total_qualifying_flashes": 2,
-          "hardest_send": {
-            "route": "Spots of Time",
-            "grade": "9A",
-            "year": 2024,
-            "fa": true,
-            "style": "redpoint",
-            "discipline": "boulder"
-          },
-          "hardest_flash": {
-            "route": "Bügeleisen",
-            "grade": "8B+",
-            "year": 2025,
-            "fa": false,
-            "style": "flash",
-            "discipline": "boulder"
-          },
-          "scoring_sends": [
-            {
-              "discipline": "boulder",
-              "route": "Spots of Time",
-              "grade": "9A",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 2862
-            },
-            {
-              "discipline": "boulder",
-              "route": "Arrival of the Birds",
-              "grade": "9A",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 2596
-            },
-            {
-              "discipline": "boulder",
-              "route": "The Dark Side",
-              "grade": "8C+",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 2977
-            },
-            {
-              "discipline": "boulder",
-              "route": "Bügeleisen",
-              "grade": "8B+",
-              "year": 2025,
-              "style": "flash",
-              "fa": false,
-              "climbing_history_climb_id": 684
-            },
-            {
-              "discipline": "boulder",
-              "route": "Momentum",
-              "grade": "8B+",
-              "year": 2023,
-              "style": "flash",
-              "fa": false,
-              "climbing_history_climb_id": 2454
-            }
-          ],
-          "rank": 11
-        },
-        {
-          "name": "Ritsu Kayotani",
-          "climbing_history_id": 2809,
-          "score": 63.0,
-          "redpoint_score": 63.0,
-          "flash_score": 0,
-          "scoring_send_count": 5,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 5,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "No One Mourns the Wicked",
-            "grade": "9A",
-            "year": 2026,
-            "fa": false,
-            "style": "redpoint",
-            "discipline": "boulder"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "boulder",
-              "route": "No One Mourns the Wicked",
-              "grade": "9A",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 4158
-            },
-            {
-              "discipline": "boulder",
-              "route": "Tanpopo",
-              "grade": "8C+",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 7284
-            },
-            {
-              "discipline": "boulder",
-              "route": "Nayuta",
-              "grade": "8C+",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1961
-            },
-            {
-              "discipline": "boulder",
-              "route": "Nexus",
-              "grade": "8C+",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1535
-            },
-            {
-              "discipline": "boulder",
-              "route": "Floatin",
-              "grade": "8C+",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1691
-            }
-          ],
-          "rank": 12
+          "rank": 13
         },
         {
           "name": "Yannick Flohé",
@@ -7289,7 +7492,7 @@
               "climbing_history_climb_id": 841
             }
           ],
-          "rank": 13
+          "rank": 14
         },
         {
           "name": "Nicolai Užnik",
@@ -7364,7 +7567,7 @@
               "climbing_history_climb_id": 3408
             }
           ],
-          "rank": 14
+          "rank": 15
         },
         {
           "name": "Adam Shahar",
@@ -7414,7 +7617,7 @@
               "climbing_history_climb_id": 1151
             }
           ],
-          "rank": 15
+          "rank": 16
         },
         {
           "name": "Beckett Hsin",
@@ -7464,7 +7667,7 @@
               "climbing_history_climb_id": 1091
             }
           ],
-          "rank": 16
+          "rank": 17
         },
         {
           "name": "Simone Tentori",
@@ -7532,7 +7735,7 @@
               "climbing_history_climb_id": 1132
             }
           ],
-          "rank": 17
+          "rank": 18
         },
         {
           "name": "Nathan Williams",
@@ -7571,47 +7774,6 @@
               "style": "redpoint",
               "fa": false,
               "climbing_history_climb_id": 1091
-            }
-          ],
-          "rank": 18
-        },
-        {
-          "name": "Ryuichi Murai",
-          "climbing_history_id": 673,
-          "score": 36.0,
-          "redpoint_score": 36.0,
-          "flash_score": 0,
-          "scoring_send_count": 2,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 2,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "Return of the Sleepwalker",
-            "grade": "9A",
-            "year": 2025,
-            "fa": false,
-            "style": "redpoint",
-            "discipline": "boulder"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "boulder",
-              "route": "Return of the Sleepwalker",
-              "grade": "9A",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1116
-            },
-            {
-              "discipline": "boulder",
-              "route": "Livin' Large",
-              "grade": "8C+",
-              "year": 2023,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 850
             }
           ],
           "rank": 19
@@ -7942,6 +8104,38 @@
           "rank": 25
         },
         {
+          "name": "Dayan Akhtar",
+          "climbing_history_id": 3515,
+          "score": 27.0,
+          "redpoint_score": 27.0,
+          "flash_score": 0,
+          "scoring_send_count": 1,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 1,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "Return of the Sleepwalker",
+            "grade": "9A",
+            "year": 2026,
+            "fa": false,
+            "style": "redpoint",
+            "discipline": "boulder"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "boulder",
+              "route": "Return of the Sleepwalker",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1116
+            }
+          ],
+          "rank": 26
+        },
+        {
           "name": "Makoto Yamauchi",
           "climbing_history_id": 844,
           "score": 27.0,
@@ -7971,7 +8165,39 @@
               "climbing_history_climb_id": 826
             }
           ],
-          "rank": 26
+          "rank": 27
+        },
+        {
+          "name": "Matthew Mendes",
+          "climbing_history_id": 2598,
+          "score": 27.0,
+          "redpoint_score": 27.0,
+          "flash_score": 0,
+          "scoring_send_count": 1,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 1,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "Realm of Tor’ment",
+            "grade": "9A",
+            "year": 2026,
+            "fa": false,
+            "style": "redpoint",
+            "discipline": "boulder"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "boulder",
+              "route": "Realm of Tor’ment",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 5246
+            }
+          ],
+          "rank": 28
         },
         {
           "name": "Nathaniel Coleman",
@@ -8003,7 +8229,7 @@
               "climbing_history_climb_id": 4158
             }
           ],
-          "rank": 27
+          "rank": 29
         },
         {
           "name": "Sam Richard",
@@ -8035,106 +8261,6 @@
               "climbing_history_climb_id": 849
             }
           ],
-          "rank": 28
-        },
-        {
-          "name": "Francesco Berardino",
-          "climbing_history_id": 1595,
-          "score": 27.0,
-          "redpoint_score": 27.0,
-          "flash_score": 0,
-          "scoring_send_count": 3,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 3,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "REM",
-            "grade": "8C+",
-            "year": 2024,
-            "fa": false,
-            "style": "redpoint",
-            "discipline": "boulder"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "boulder",
-              "route": "REM",
-              "grade": "8C+",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1135
-            },
-            {
-              "discipline": "boulder",
-              "route": "Return of the Dreamtime",
-              "grade": "8C+",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 2380
-            },
-            {
-              "discipline": "boulder",
-              "route": "Off the Wagon Low",
-              "grade": "8C+",
-              "year": 2023,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 830
-            }
-          ],
-          "rank": 29
-        },
-        {
-          "name": "Liam Andrews-Bancroft",
-          "climbing_history_id": 2043,
-          "score": 27.0,
-          "redpoint_score": 27.0,
-          "flash_score": 0,
-          "scoring_send_count": 3,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 3,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "Sword of Damocles",
-            "grade": "8C+",
-            "year": 2026,
-            "fa": false,
-            "style": "redpoint",
-            "discipline": "boulder"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "boulder",
-              "route": "Sword of Damocles",
-              "grade": "8C+",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 4038
-            },
-            {
-              "discipline": "boulder",
-              "route": "Creature from the Black Lagoon",
-              "grade": "8C+",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1091
-            },
-            {
-              "discipline": "boulder",
-              "route": "Insomniac",
-              "grade": "8C+",
-              "year": 2023,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1341
-            }
-          ],
           "rank": 30
         }
       ]
@@ -8144,13 +8270,13 @@
         {
           "name": "Adam Ondra",
           "climbing_history_id": 467,
-          "score": 299.49,
-          "redpoint_score": 281.37,
+          "score": 309.91,
+          "redpoint_score": 291.79,
           "flash_score": 18.12,
           "scoring_send_count": 10,
           "scoring_flash_count": 10,
-          "total_qualifying_sends": 33,
-          "total_qualifying_flashes": 42,
+          "total_qualifying_sends": 34,
+          "total_qualifying_flashes": 41,
           "hardest_send": {
             "route": "Exodia",
             "grade": "9A+",
@@ -8176,6 +8302,15 @@
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 465
+            },
+            {
+              "discipline": "sport",
+              "route": "Huga Chaga",
+              "grade": "9b+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 8690
             },
             {
               "discipline": "sport",
@@ -8293,15 +8428,6 @@
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 1680
-            },
-            {
-              "discipline": "boulder",
-              "route": "Brutal Rider",
-              "grade": "8C+",
-              "year": 2020,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 1679
             },
             {
               "discipline": "boulder",
@@ -8526,6 +8652,239 @@
           "rank": 2
         },
         {
+          "name": "Aidan Roberts",
+          "climbing_history_id": 227,
+          "score": 227.0,
+          "redpoint_score": 225.0,
+          "flash_score": 2.0,
+          "scoring_send_count": 9,
+          "scoring_flash_count": 2,
+          "total_qualifying_sends": 9,
+          "total_qualifying_flashes": 2,
+          "hardest_send": {
+            "route": "The Nth Degree",
+            "grade": "9A+",
+            "year": 2026,
+            "fa": true,
+            "style": "redpoint",
+            "discipline": "boulder"
+          },
+          "hardest_flash": {
+            "route": "Bügeleisen",
+            "grade": "8B+",
+            "year": 2025,
+            "fa": false,
+            "style": "flash",
+            "discipline": "boulder"
+          },
+          "scoring_sends": [
+            {
+              "discipline": "boulder",
+              "route": "The Nth Degree",
+              "grade": "9A+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 6440
+            },
+            {
+              "discipline": "boulder",
+              "route": "Mistillery",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 7059
+            },
+            {
+              "discipline": "boulder",
+              "route": "Spots of Time",
+              "grade": "9A",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 2862
+            },
+            {
+              "discipline": "boulder",
+              "route": "Arrival of the Birds",
+              "grade": "9A",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 2596
+            },
+            {
+              "discipline": "boulder",
+              "route": "Alphane",
+              "grade": "9A",
+              "year": 2022,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1919
+            },
+            {
+              "discipline": "boulder",
+              "route": "The Dark Side",
+              "grade": "8C+",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 2977
+            },
+            {
+              "discipline": "boulder",
+              "route": "Isles of Wonder SDS",
+              "grade": "8C+",
+              "year": 2022,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 1989
+            },
+            {
+              "discipline": "boulder",
+              "route": "Vecchio Leone SDS",
+              "grade": "8C+",
+              "year": 2022,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 2194
+            },
+            {
+              "discipline": "boulder",
+              "route": "Superpowers",
+              "grade": "8C+",
+              "year": 2020,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 101
+            },
+            {
+              "discipline": "boulder",
+              "route": "Bügeleisen",
+              "grade": "8B+",
+              "year": 2025,
+              "style": "flash",
+              "fa": false,
+              "climbing_history_climb_id": 684
+            },
+            {
+              "discipline": "boulder",
+              "route": "Momentum",
+              "grade": "8B+",
+              "year": 2023,
+              "style": "flash",
+              "fa": false,
+              "climbing_history_climb_id": 2454
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "name": "Sean Bailey",
+          "climbing_history_id": 980,
+          "score": 205.11,
+          "redpoint_score": 205.11,
+          "flash_score": 0,
+          "scoring_send_count": 9,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 9,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "Duality of Man",
+            "grade": "9c",
+            "year": 2025,
+            "fa": true,
+            "style": "redpoint",
+            "discipline": "sport"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "sport",
+              "route": "Duality of Man",
+              "grade": "9c",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 5175
+            },
+            {
+              "discipline": "sport",
+              "route": "Wonka Vision",
+              "grade": "9b+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 2993
+            },
+            {
+              "discipline": "sport",
+              "route": "Bibliographie",
+              "grade": "9b+",
+              "year": 2021,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 466
+            },
+            {
+              "discipline": "boulder",
+              "route": "Arrival of the Birds",
+              "grade": "9A",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 2596
+            },
+            {
+              "discipline": "boulder",
+              "route": "Shaolin",
+              "grade": "9A",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 4136
+            },
+            {
+              "discipline": "boulder",
+              "route": "Alphane",
+              "grade": "9A",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1919
+            },
+            {
+              "discipline": "boulder",
+              "route": "Devilution",
+              "grade": "8C+",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 3051
+            },
+            {
+              "discipline": "boulder",
+              "route": "Floatin",
+              "grade": "8C+",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1691
+            },
+            {
+              "discipline": "boulder",
+              "route": "Grand Illusion",
+              "grade": "8C+",
+              "year": 2020,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1285
+            }
+          ],
+          "rank": 4
+        },
+        {
           "name": "Will Bosi",
           "climbing_history_id": 132,
           "score": 194.42,
@@ -8679,102 +9038,7 @@
               "climbing_history_climb_id": 1881
             }
           ],
-          "rank": 3
-        },
-        {
-          "name": "Sean Bailey",
-          "climbing_history_id": 980,
-          "score": 185.69,
-          "redpoint_score": 185.69,
-          "flash_score": 0,
-          "scoring_send_count": 8,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 8,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "Duality of Man",
-            "grade": "9c",
-            "year": 2025,
-            "fa": true,
-            "style": "redpoint",
-            "discipline": "sport"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "sport",
-              "route": "Duality of Man",
-              "grade": "9c",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 5175
-            },
-            {
-              "discipline": "sport",
-              "route": "Bibliographie",
-              "grade": "9b+",
-              "year": 2021,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 466
-            },
-            {
-              "discipline": "boulder",
-              "route": "Arrival of the Birds",
-              "grade": "9A",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 2596
-            },
-            {
-              "discipline": "boulder",
-              "route": "Shaolin",
-              "grade": "9A",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 4136
-            },
-            {
-              "discipline": "boulder",
-              "route": "Alphane",
-              "grade": "9A",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1919
-            },
-            {
-              "discipline": "boulder",
-              "route": "Devilution",
-              "grade": "8C+",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 3051
-            },
-            {
-              "discipline": "boulder",
-              "route": "Floatin",
-              "grade": "8C+",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1691
-            },
-            {
-              "discipline": "boulder",
-              "route": "Grand Illusion",
-              "grade": "8C+",
-              "year": 2020,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1285
-            }
-          ],
-          "rank": 4
+          "rank": 5
         },
         {
           "name": "Simon Lorenzi",
@@ -8894,7 +9158,7 @@
               "climbing_history_climb_id": 2033
             }
           ],
-          "rank": 5
+          "rank": 6
         },
         {
           "name": "Seb Bouin",
@@ -8970,21 +9234,21 @@
             },
             {
               "discipline": "sport",
-              "route": "Vidra la Vida",
-              "grade": "9b",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 5308
-            },
-            {
-              "discipline": "sport",
               "route": "El Gran Cabrón",
               "grade": "9b",
               "year": 2026,
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 4716
+            },
+            {
+              "discipline": "sport",
+              "route": "Vidra la Vida",
+              "grade": "9b",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 5308
             },
             {
               "discipline": "sport",
@@ -9023,7 +9287,7 @@
               "climbing_history_climb_id": 2673
             }
           ],
-          "rank": 6
+          "rank": 7
         },
         {
           "name": "Elias Iagnemma",
@@ -9100,7 +9364,7 @@
               "climbing_history_climb_id": 550
             }
           ],
-          "rank": 7
+          "rank": 8
         },
         {
           "name": "Jorge Díaz-Rullo",
@@ -9238,7 +9502,7 @@
               "climbing_history_climb_id": 3265
             }
           ],
-          "rank": 8
+          "rank": 9
         },
         {
           "name": "Zach Galla",
@@ -9342,7 +9606,7 @@
               "climbing_history_climb_id": 1285
             }
           ],
-          "rank": 9
+          "rank": 10
         },
         {
           "name": "Shawn Raboutou",
@@ -9455,7 +9719,7 @@
               "climbing_history_climb_id": 850
             }
           ],
-          "rank": 10
+          "rank": 11
         },
         {
           "name": "Stefano Ghisolfi",
@@ -9566,117 +9830,6 @@
               "style": "redpoint",
               "fa": false,
               "climbing_history_climb_id": 550
-            }
-          ],
-          "rank": 11
-        },
-        {
-          "name": "Aidan Roberts",
-          "climbing_history_id": 227,
-          "score": 119.0,
-          "redpoint_score": 117.0,
-          "flash_score": 2.0,
-          "scoring_send_count": 7,
-          "scoring_flash_count": 2,
-          "total_qualifying_sends": 7,
-          "total_qualifying_flashes": 2,
-          "hardest_send": {
-            "route": "Spots of Time",
-            "grade": "9A",
-            "year": 2024,
-            "fa": true,
-            "style": "redpoint",
-            "discipline": "boulder"
-          },
-          "hardest_flash": {
-            "route": "Bügeleisen",
-            "grade": "8B+",
-            "year": 2025,
-            "fa": false,
-            "style": "flash",
-            "discipline": "boulder"
-          },
-          "scoring_sends": [
-            {
-              "discipline": "boulder",
-              "route": "Spots of Time",
-              "grade": "9A",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 2862
-            },
-            {
-              "discipline": "boulder",
-              "route": "Arrival of the Birds",
-              "grade": "9A",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 2596
-            },
-            {
-              "discipline": "boulder",
-              "route": "Alphane",
-              "grade": "9A",
-              "year": 2022,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1919
-            },
-            {
-              "discipline": "boulder",
-              "route": "The Dark Side",
-              "grade": "8C+",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 2977
-            },
-            {
-              "discipline": "boulder",
-              "route": "Isles of Wonder SDS",
-              "grade": "8C+",
-              "year": 2022,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 1989
-            },
-            {
-              "discipline": "boulder",
-              "route": "Vecchio Leone SDS",
-              "grade": "8C+",
-              "year": 2022,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 2194
-            },
-            {
-              "discipline": "boulder",
-              "route": "Superpowers",
-              "grade": "8C+",
-              "year": 2020,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 101
-            },
-            {
-              "discipline": "boulder",
-              "route": "Bügeleisen",
-              "grade": "8B+",
-              "year": 2025,
-              "style": "flash",
-              "fa": false,
-              "climbing_history_climb_id": 684
-            },
-            {
-              "discipline": "boulder",
-              "route": "Momentum",
-              "grade": "8B+",
-              "year": 2023,
-              "style": "flash",
-              "fa": false,
-              "climbing_history_climb_id": 2454
             }
           ],
           "rank": 12
@@ -9791,7 +9944,7 @@
             },
             {
               "discipline": "boulder",
-              "route": "The Ice Knife SDS",
+              "route": "The Ice Knife sit",
               "grade": "8C+",
               "year": 2013,
               "style": "redpoint",
@@ -9922,6 +10075,101 @@
           "rank": 14
         },
         {
+          "name": "Ryuichi Murai",
+          "climbing_history_id": 673,
+          "score": 108.0,
+          "redpoint_score": 108.0,
+          "flash_score": 0,
+          "scoring_send_count": 8,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 8,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "Alphane",
+            "grade": "9A",
+            "year": 2026,
+            "fa": false,
+            "style": "redpoint",
+            "discipline": "boulder"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "boulder",
+              "route": "Alphane",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1919
+            },
+            {
+              "discipline": "boulder",
+              "route": "Return of the Sleepwalker",
+              "grade": "9A",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1116
+            },
+            {
+              "discipline": "boulder",
+              "route": "Off the Wagon Low",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 830
+            },
+            {
+              "discipline": "boulder",
+              "route": "Return of the Dreamtime",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 2380
+            },
+            {
+              "discipline": "boulder",
+              "route": "Livin' Large",
+              "grade": "8C+",
+              "year": 2023,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 850
+            },
+            {
+              "discipline": "boulder",
+              "route": "Nexus",
+              "grade": "8C+",
+              "year": 2021,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 1535
+            },
+            {
+              "discipline": "boulder",
+              "route": "Floatin",
+              "grade": "8C+",
+              "year": 2021,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 1691
+            },
+            {
+              "discipline": "boulder",
+              "route": "United",
+              "grade": "8C+",
+              "year": 2019,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 832
+            }
+          ],
+          "rank": 15
+        },
+        {
           "name": "Alex Megos",
           "climbing_history_id": 472,
           "score": 107.25,
@@ -9929,7 +10177,7 @@
           "flash_score": 3.7,
           "scoring_send_count": 10,
           "scoring_flash_count": 5,
-          "total_qualifying_sends": 14,
+          "total_qualifying_sends": 15,
           "total_qualifying_flashes": 12,
           "hardest_send": {
             "route": "Change",
@@ -9995,6 +10243,15 @@
             },
             {
               "discipline": "sport",
+              "route": "Artaburu",
+              "grade": "9b",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1572
+            },
+            {
+              "discipline": "sport",
               "route": "Tuareg Blanco",
               "grade": "9b",
               "year": 2025,
@@ -10028,15 +10285,6 @@
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 1991
-            },
-            {
-              "discipline": "sport",
-              "route": "The Full Journey",
-              "grade": "9b",
-              "year": 2022,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 2117
             },
             {
               "discipline": "sport",
@@ -10084,7 +10332,7 @@
               "climbing_history_climb_id": 593
             }
           ],
-          "rank": 15
+          "rank": 16
         },
         {
           "name": "Yannick Flohé",
@@ -10195,7 +10443,84 @@
               "climbing_history_climb_id": 841
             }
           ],
-          "rank": 16
+          "rank": 17
+        },
+        {
+          "name": "Ritsu Kayotani",
+          "climbing_history_id": 2809,
+          "score": 90.0,
+          "redpoint_score": 90.0,
+          "flash_score": 0,
+          "scoring_send_count": 6,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 6,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "No One Mourns the Wicked",
+            "grade": "9A",
+            "year": 2026,
+            "fa": false,
+            "style": "redpoint",
+            "discipline": "boulder"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "boulder",
+              "route": "No One Mourns the Wicked",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 4158
+            },
+            {
+              "discipline": "boulder",
+              "route": "Return of the Sleepwalker",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1116
+            },
+            {
+              "discipline": "boulder",
+              "route": "Tanpopo",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 7284
+            },
+            {
+              "discipline": "boulder",
+              "route": "Nayuta",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1961
+            },
+            {
+              "discipline": "boulder",
+              "route": "Nexus",
+              "grade": "8C+",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1535
+            },
+            {
+              "discipline": "boulder",
+              "route": "Floatin",
+              "grade": "8C+",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1691
+            }
+          ],
+          "rank": 18
         },
         {
           "name": "Sungsu Lee",
@@ -10272,18 +10597,18 @@
               "climbing_history_climb_id": 1151
             }
           ],
-          "rank": 17
+          "rank": 19
         },
         {
           "name": "Hamish McArthur",
           "climbing_history_id": 152,
-          "score": 73.0,
+          "score": 73.25,
           "redpoint_score": 72.0,
-          "flash_score": 1.0,
+          "flash_score": 1.25,
           "scoring_send_count": 4,
-          "scoring_flash_count": 1,
+          "scoring_flash_count": 2,
           "total_qualifying_sends": 4,
-          "total_qualifying_flashes": 1,
+          "total_qualifying_flashes": 2,
           "hardest_send": {
             "route": "Megatron",
             "grade": "9A",
@@ -10293,14 +10618,23 @@
             "discipline": "boulder"
           },
           "hardest_flash": {
-            "route": "Fool Me Once",
-            "grade": "8B+",
-            "year": 2025,
+            "route": "Silent Menace",
+            "grade": "8c+",
+            "year": 2026,
             "fa": false,
             "style": "flash",
-            "discipline": "boulder"
+            "discipline": "sport"
           },
           "scoring_sends": [
+            {
+              "discipline": "sport",
+              "route": "Silent Menace",
+              "grade": "8c+",
+              "year": 2026,
+              "style": "flash",
+              "fa": false,
+              "climbing_history_climb_id": 8567
+            },
             {
               "discipline": "boulder",
               "route": "Megatron",
@@ -10347,7 +10681,7 @@
               "climbing_history_climb_id": 2358
             }
           ],
-          "rank": 18
+          "rank": 20
         },
         {
           "name": "Drew Ruana",
@@ -10398,7 +10732,7 @@
             },
             {
               "discipline": "boulder",
-              "route": "The Ice Knife SDS",
+              "route": "The Ice Knife sit",
               "grade": "8C+",
               "year": 2022,
               "style": "redpoint",
@@ -10442,7 +10776,7 @@
               "climbing_history_climb_id": 1091
             }
           ],
-          "rank": 19
+          "rank": 21
         },
         {
           "name": "Matt Fultz",
@@ -10537,7 +10871,7 @@
               "climbing_history_climb_id": 580
             }
           ],
-          "rank": 20
+          "rank": 22
         },
         {
           "name": "Chris Sharma",
@@ -10639,142 +10973,6 @@
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 488
-            }
-          ],
-          "rank": 21
-        },
-        {
-          "name": "Ritsu Kayotani",
-          "climbing_history_id": 2809,
-          "score": 63.0,
-          "redpoint_score": 63.0,
-          "flash_score": 0,
-          "scoring_send_count": 5,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 5,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "No One Mourns the Wicked",
-            "grade": "9A",
-            "year": 2026,
-            "fa": false,
-            "style": "redpoint",
-            "discipline": "boulder"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "boulder",
-              "route": "No One Mourns the Wicked",
-              "grade": "9A",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 4158
-            },
-            {
-              "discipline": "boulder",
-              "route": "Tanpopo",
-              "grade": "8C+",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 7284
-            },
-            {
-              "discipline": "boulder",
-              "route": "Nayuta",
-              "grade": "8C+",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1961
-            },
-            {
-              "discipline": "boulder",
-              "route": "Nexus",
-              "grade": "8C+",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1535
-            },
-            {
-              "discipline": "boulder",
-              "route": "Floatin",
-              "grade": "8C+",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1691
-            }
-          ],
-          "rank": 22
-        },
-        {
-          "name": "Ryuichi Murai",
-          "climbing_history_id": 673,
-          "score": 63.0,
-          "redpoint_score": 63.0,
-          "flash_score": 0,
-          "scoring_send_count": 5,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 5,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "Return of the Sleepwalker",
-            "grade": "9A",
-            "year": 2025,
-            "fa": false,
-            "style": "redpoint",
-            "discipline": "boulder"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "boulder",
-              "route": "Return of the Sleepwalker",
-              "grade": "9A",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1116
-            },
-            {
-              "discipline": "boulder",
-              "route": "Livin' Large",
-              "grade": "8C+",
-              "year": 2023,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 850
-            },
-            {
-              "discipline": "boulder",
-              "route": "Nexus",
-              "grade": "8C+",
-              "year": 2021,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 1535
-            },
-            {
-              "discipline": "boulder",
-              "route": "Floatin",
-              "grade": "8C+",
-              "year": 2021,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 1691
-            },
-            {
-              "discipline": "boulder",
-              "route": "United",
-              "grade": "8C+",
-              "year": 2019,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 832
             }
           ],
           "rank": 23
@@ -10903,21 +11101,21 @@
             },
             {
               "discipline": "boulder",
-              "route": "Hypothèse (assis)",
-              "grade": "8C+",
-              "year": 2019,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 1549
-            },
-            {
-              "discipline": "boulder",
               "route": "No Kpote Only",
               "grade": "8C+",
               "year": 2019,
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 827
+            },
+            {
+              "discipline": "boulder",
+              "route": "Hypothèse (assis)",
+              "grade": "8C+",
+              "year": 2019,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 1549
             },
             {
               "discipline": "boulder",
@@ -11141,21 +11339,21 @@
             },
             {
               "discipline": "sport",
-              "route": "Delincuente Natural (extension)",
-              "grade": "9b",
-              "year": 2022,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 482
-            },
-            {
-              "discipline": "sport",
               "route": "El Picacho",
               "grade": "9b",
               "year": 2022,
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 3111
+            },
+            {
+              "discipline": "sport",
+              "route": "Delincuente Natural (extension)",
+              "grade": "9b",
+              "year": 2022,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 482
             },
             {
               "discipline": "sport",
@@ -11455,6 +11653,185 @@
           "rank": 1
         },
         {
+          "name": "Sean Bailey",
+          "climbing_history_id": 980,
+          "score": 176.69,
+          "redpoint_score": 176.69,
+          "flash_score": 0,
+          "scoring_send_count": 7,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 7,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "Duality of Man",
+            "grade": "9c",
+            "year": 2025,
+            "fa": true,
+            "style": "redpoint",
+            "discipline": "sport"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "sport",
+              "route": "Duality of Man",
+              "grade": "9c",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 5175
+            },
+            {
+              "discipline": "sport",
+              "route": "Wonka Vision",
+              "grade": "9b+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 2993
+            },
+            {
+              "discipline": "boulder",
+              "route": "Arrival of the Birds",
+              "grade": "9A",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 2596
+            },
+            {
+              "discipline": "boulder",
+              "route": "Shaolin",
+              "grade": "9A",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 4136
+            },
+            {
+              "discipline": "boulder",
+              "route": "Alphane",
+              "grade": "9A",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1919
+            },
+            {
+              "discipline": "boulder",
+              "route": "Devilution",
+              "grade": "8C+",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 3051
+            },
+            {
+              "discipline": "boulder",
+              "route": "Floatin",
+              "grade": "8C+",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1691
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "name": "Aidan Roberts",
+          "climbing_history_id": 227,
+          "score": 173.0,
+          "redpoint_score": 171.0,
+          "flash_score": 2.0,
+          "scoring_send_count": 5,
+          "scoring_flash_count": 2,
+          "total_qualifying_sends": 5,
+          "total_qualifying_flashes": 2,
+          "hardest_send": {
+            "route": "The Nth Degree",
+            "grade": "9A+",
+            "year": 2026,
+            "fa": true,
+            "style": "redpoint",
+            "discipline": "boulder"
+          },
+          "hardest_flash": {
+            "route": "Bügeleisen",
+            "grade": "8B+",
+            "year": 2025,
+            "fa": false,
+            "style": "flash",
+            "discipline": "boulder"
+          },
+          "scoring_sends": [
+            {
+              "discipline": "boulder",
+              "route": "The Nth Degree",
+              "grade": "9A+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 6440
+            },
+            {
+              "discipline": "boulder",
+              "route": "Mistillery",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 7059
+            },
+            {
+              "discipline": "boulder",
+              "route": "Spots of Time",
+              "grade": "9A",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 2862
+            },
+            {
+              "discipline": "boulder",
+              "route": "Arrival of the Birds",
+              "grade": "9A",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 2596
+            },
+            {
+              "discipline": "boulder",
+              "route": "The Dark Side",
+              "grade": "8C+",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 2977
+            },
+            {
+              "discipline": "boulder",
+              "route": "Bügeleisen",
+              "grade": "8B+",
+              "year": 2025,
+              "style": "flash",
+              "fa": false,
+              "climbing_history_climb_id": 684
+            },
+            {
+              "discipline": "boulder",
+              "route": "Momentum",
+              "grade": "8B+",
+              "year": 2023,
+              "style": "flash",
+              "fa": false,
+              "climbing_history_climb_id": 2454
+            }
+          ],
+          "rank": 3
+        },
+        {
           "name": "Will Bosi",
           "climbing_history_id": 132,
           "score": 157.42,
@@ -11581,84 +11958,7 @@
               "climbing_history_climb_id": 2389
             }
           ],
-          "rank": 2
-        },
-        {
-          "name": "Sean Bailey",
-          "climbing_history_id": 980,
-          "score": 157.27,
-          "redpoint_score": 157.27,
-          "flash_score": 0,
-          "scoring_send_count": 6,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 6,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "Duality of Man",
-            "grade": "9c",
-            "year": 2025,
-            "fa": true,
-            "style": "redpoint",
-            "discipline": "sport"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "sport",
-              "route": "Duality of Man",
-              "grade": "9c",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 5175
-            },
-            {
-              "discipline": "boulder",
-              "route": "Arrival of the Birds",
-              "grade": "9A",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 2596
-            },
-            {
-              "discipline": "boulder",
-              "route": "Shaolin",
-              "grade": "9A",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 4136
-            },
-            {
-              "discipline": "boulder",
-              "route": "Alphane",
-              "grade": "9A",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1919
-            },
-            {
-              "discipline": "boulder",
-              "route": "Devilution",
-              "grade": "8C+",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 3051
-            },
-            {
-              "discipline": "boulder",
-              "route": "Floatin",
-              "grade": "8C+",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1691
-            }
-          ],
-          "rank": 3
+          "rank": 4
         },
         {
           "name": "Jorge Díaz-Rullo",
@@ -11787,77 +12087,18 @@
               "climbing_history_climb_id": 3265
             }
           ],
-          "rank": 4
-        },
-        {
-          "name": "Elias Iagnemma",
-          "climbing_history_id": 913,
-          "score": 144.0,
-          "redpoint_score": 144.0,
-          "flash_score": 0,
-          "scoring_send_count": 4,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 4,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "Exodia",
-            "grade": "9A+",
-            "year": 2025,
-            "fa": true,
-            "style": "redpoint",
-            "discipline": "boulder"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "boulder",
-              "route": "Exodia",
-              "grade": "9A+",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 6431
-            },
-            {
-              "discipline": "boulder",
-              "route": "The Big Slamm",
-              "grade": "9A",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 4493
-            },
-            {
-              "discipline": "boulder",
-              "route": "Burden of Dreams",
-              "grade": "9A",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 826
-            },
-            {
-              "discipline": "boulder",
-              "route": "Ephyra",
-              "grade": "8C+",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1132
-            }
-          ],
           "rank": 5
         },
         {
           "name": "Adam Ondra",
           "climbing_history_id": 467,
-          "score": 128.95,
-          "redpoint_score": 114.47,
+          "score": 148.37,
+          "redpoint_score": 133.89,
           "flash_score": 14.48,
-          "scoring_send_count": 3,
+          "scoring_send_count": 4,
           "scoring_flash_count": 7,
-          "total_qualifying_sends": 3,
-          "total_qualifying_flashes": 12,
+          "total_qualifying_sends": 4,
+          "total_qualifying_flashes": 11,
           "hardest_send": {
             "route": "Exodia",
             "grade": "9A+",
@@ -11875,6 +12116,15 @@
             "discipline": "sport"
           },
           "scoring_sends": [
+            {
+              "discipline": "sport",
+              "route": "Huga Chaga",
+              "grade": "9b+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 8690
+            },
             {
               "discipline": "sport",
               "route": "B je to!",
@@ -11969,6 +12219,65 @@
           "rank": 6
         },
         {
+          "name": "Elias Iagnemma",
+          "climbing_history_id": 913,
+          "score": 144.0,
+          "redpoint_score": 144.0,
+          "flash_score": 0,
+          "scoring_send_count": 4,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 4,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "Exodia",
+            "grade": "9A+",
+            "year": 2025,
+            "fa": true,
+            "style": "redpoint",
+            "discipline": "boulder"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "boulder",
+              "route": "Exodia",
+              "grade": "9A+",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 6431
+            },
+            {
+              "discipline": "boulder",
+              "route": "The Big Slamm",
+              "grade": "9A",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 4493
+            },
+            {
+              "discipline": "boulder",
+              "route": "Burden of Dreams",
+              "grade": "9A",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 826
+            },
+            {
+              "discipline": "boulder",
+              "route": "Ephyra",
+              "grade": "8C+",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1132
+            }
+          ],
+          "rank": 7
+        },
+        {
           "name": "Zach Galla",
           "climbing_history_id": 1116,
           "score": 126.0,
@@ -12061,7 +12370,7 @@
               "climbing_history_climb_id": 4334
             }
           ],
-          "rank": 7
+          "rank": 8
         },
         {
           "name": "Noah Wheeler",
@@ -12154,7 +12463,7 @@
               "climbing_history_climb_id": 3673
             }
           ],
-          "rank": 8
+          "rank": 9
         },
         {
           "name": "Simon Lorenzi",
@@ -12229,7 +12538,84 @@
               "climbing_history_climb_id": 2033
             }
           ],
-          "rank": 9
+          "rank": 10
+        },
+        {
+          "name": "Ritsu Kayotani",
+          "climbing_history_id": 2809,
+          "score": 90.0,
+          "redpoint_score": 90.0,
+          "flash_score": 0,
+          "scoring_send_count": 6,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 6,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "No One Mourns the Wicked",
+            "grade": "9A",
+            "year": 2026,
+            "fa": false,
+            "style": "redpoint",
+            "discipline": "boulder"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "boulder",
+              "route": "No One Mourns the Wicked",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 4158
+            },
+            {
+              "discipline": "boulder",
+              "route": "Return of the Sleepwalker",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1116
+            },
+            {
+              "discipline": "boulder",
+              "route": "Tanpopo",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 7284
+            },
+            {
+              "discipline": "boulder",
+              "route": "Nayuta",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1961
+            },
+            {
+              "discipline": "boulder",
+              "route": "Nexus",
+              "grade": "8C+",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1535
+            },
+            {
+              "discipline": "boulder",
+              "route": "Floatin",
+              "grade": "8C+",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1691
+            }
+          ],
+          "rank": 11
         },
         {
           "name": "Sungsu Lee",
@@ -12306,7 +12692,7 @@
               "climbing_history_climb_id": 1151
             }
           ],
-          "rank": 10
+          "rank": 12
         },
         {
           "name": "Yannick Flohé",
@@ -12408,7 +12794,7 @@
               "climbing_history_climb_id": 841
             }
           ],
-          "rank": 11
+          "rank": 13
         },
         {
           "name": "Seb Bouin",
@@ -12457,21 +12843,21 @@
             },
             {
               "discipline": "sport",
-              "route": "Vidra la Vida",
-              "grade": "9b",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 5308
-            },
-            {
-              "discipline": "sport",
               "route": "El Gran Cabrón",
               "grade": "9b",
               "year": 2026,
               "style": "redpoint",
               "fa": true,
               "climbing_history_climb_id": 4716
+            },
+            {
+              "discipline": "sport",
+              "route": "Vidra la Vida",
+              "grade": "9b",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": true,
+              "climbing_history_climb_id": 5308
             },
             {
               "discipline": "sport",
@@ -12528,18 +12914,86 @@
               "climbing_history_climb_id": 2673
             }
           ],
-          "rank": 12
+          "rank": 14
+        },
+        {
+          "name": "Ryuichi Murai",
+          "climbing_history_id": 673,
+          "score": 81.0,
+          "redpoint_score": 81.0,
+          "flash_score": 0,
+          "scoring_send_count": 5,
+          "scoring_flash_count": 0,
+          "total_qualifying_sends": 5,
+          "total_qualifying_flashes": 0,
+          "hardest_send": {
+            "route": "Alphane",
+            "grade": "9A",
+            "year": 2026,
+            "fa": false,
+            "style": "redpoint",
+            "discipline": "boulder"
+          },
+          "hardest_flash": null,
+          "scoring_sends": [
+            {
+              "discipline": "boulder",
+              "route": "Alphane",
+              "grade": "9A",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1919
+            },
+            {
+              "discipline": "boulder",
+              "route": "Return of the Sleepwalker",
+              "grade": "9A",
+              "year": 2025,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 1116
+            },
+            {
+              "discipline": "boulder",
+              "route": "Off the Wagon Low",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 830
+            },
+            {
+              "discipline": "boulder",
+              "route": "Return of the Dreamtime",
+              "grade": "8C+",
+              "year": 2026,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 2380
+            },
+            {
+              "discipline": "boulder",
+              "route": "Livin' Large",
+              "grade": "8C+",
+              "year": 2023,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 850
+            }
+          ],
+          "rank": 15
         },
         {
           "name": "Hamish McArthur",
           "climbing_history_id": 152,
-          "score": 73.0,
+          "score": 73.25,
           "redpoint_score": 72.0,
-          "flash_score": 1.0,
+          "flash_score": 1.25,
           "scoring_send_count": 4,
-          "scoring_flash_count": 1,
+          "scoring_flash_count": 2,
           "total_qualifying_sends": 4,
-          "total_qualifying_flashes": 1,
+          "total_qualifying_flashes": 2,
           "hardest_send": {
             "route": "Megatron",
             "grade": "9A",
@@ -12549,14 +13003,23 @@
             "discipline": "boulder"
           },
           "hardest_flash": {
-            "route": "Fool Me Once",
-            "grade": "8B+",
-            "year": 2025,
+            "route": "Silent Menace",
+            "grade": "8c+",
+            "year": 2026,
             "fa": false,
             "style": "flash",
-            "discipline": "boulder"
+            "discipline": "sport"
           },
           "scoring_sends": [
+            {
+              "discipline": "sport",
+              "route": "Silent Menace",
+              "grade": "8c+",
+              "year": 2026,
+              "style": "flash",
+              "fa": false,
+              "climbing_history_climb_id": 8567
+            },
             {
               "discipline": "boulder",
               "route": "Megatron",
@@ -12603,150 +13066,136 @@
               "climbing_history_climb_id": 2358
             }
           ],
-          "rank": 13
+          "rank": 16
         },
         {
-          "name": "Aidan Roberts",
-          "climbing_history_id": 227,
-          "score": 65.0,
-          "redpoint_score": 63.0,
-          "flash_score": 2.0,
-          "scoring_send_count": 3,
-          "scoring_flash_count": 2,
-          "total_qualifying_sends": 3,
-          "total_qualifying_flashes": 2,
+          "name": "Alex Megos",
+          "climbing_history_id": 472,
+          "score": 60.22,
+          "redpoint_score": 58.24,
+          "flash_score": 1.98,
+          "scoring_send_count": 7,
+          "scoring_flash_count": 4,
+          "total_qualifying_sends": 7,
+          "total_qualifying_flashes": 4,
           "hardest_send": {
-            "route": "Spots of Time",
-            "grade": "9A",
+            "route": "Change",
+            "grade": "9b+",
             "year": 2024,
-            "fa": true,
+            "fa": false,
             "style": "redpoint",
-            "discipline": "boulder"
+            "discipline": "sport"
           },
           "hardest_flash": {
-            "route": "Bügeleisen",
-            "grade": "8B+",
-            "year": 2025,
-            "fa": false,
-            "style": "flash",
-            "discipline": "boulder"
-          },
-          "scoring_sends": [
-            {
-              "discipline": "boulder",
-              "route": "Spots of Time",
-              "grade": "9A",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 2862
-            },
-            {
-              "discipline": "boulder",
-              "route": "Arrival of the Birds",
-              "grade": "9A",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 2596
-            },
-            {
-              "discipline": "boulder",
-              "route": "The Dark Side",
-              "grade": "8C+",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 2977
-            },
-            {
-              "discipline": "boulder",
-              "route": "Bügeleisen",
-              "grade": "8B+",
-              "year": 2025,
-              "style": "flash",
-              "fa": false,
-              "climbing_history_climb_id": 684
-            },
-            {
-              "discipline": "boulder",
-              "route": "Momentum",
-              "grade": "8B+",
-              "year": 2023,
-              "style": "flash",
-              "fa": false,
-              "climbing_history_climb_id": 2454
-            }
-          ],
-          "rank": 14
-        },
-        {
-          "name": "Ritsu Kayotani",
-          "climbing_history_id": 2809,
-          "score": 63.0,
-          "redpoint_score": 63.0,
-          "flash_score": 0,
-          "scoring_send_count": 5,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 5,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "No One Mourns the Wicked",
-            "grade": "9A",
+            "route": "Baby Cakes",
+            "grade": "9a",
             "year": 2026,
             "fa": false,
-            "style": "redpoint",
-            "discipline": "boulder"
+            "style": "flash",
+            "discipline": "sport"
           },
-          "hardest_flash": null,
           "scoring_sends": [
             {
-              "discipline": "boulder",
-              "route": "No One Mourns the Wicked",
-              "grade": "9A",
+              "discipline": "sport",
+              "route": "Change",
+              "grade": "9b+",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 469
+            },
+            {
+              "discipline": "sport",
+              "route": "Le Bruit de l’Acid",
+              "grade": "9b",
               "year": 2026,
               "style": "redpoint",
               "fa": false,
-              "climbing_history_climb_id": 4158
+              "climbing_history_climb_id": 5170
             },
             {
-              "discipline": "boulder",
-              "route": "Tanpopo",
-              "grade": "8C+",
+              "discipline": "sport",
+              "route": "Slice of Heaven",
+              "grade": "9b",
               "year": 2026,
               "style": "redpoint",
               "fa": true,
-              "climbing_history_climb_id": 7284
+              "climbing_history_climb_id": 8459
             },
             {
-              "discipline": "boulder",
-              "route": "Nayuta",
-              "grade": "8C+",
+              "discipline": "sport",
+              "route": "Artaburu",
+              "grade": "9b",
               "year": 2026,
               "style": "redpoint",
               "fa": false,
-              "climbing_history_climb_id": 1961
+              "climbing_history_climb_id": 1572
             },
             {
-              "discipline": "boulder",
-              "route": "Nexus",
-              "grade": "8C+",
+              "discipline": "sport",
+              "route": "Tuareg Blanco",
+              "grade": "9b",
               "year": 2025,
               "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1535
+              "fa": true,
+              "climbing_history_climb_id": 4492
             },
             {
-              "discipline": "boulder",
-              "route": "Floatin",
-              "grade": "8C+",
-              "year": 2025,
+              "discipline": "sport",
+              "route": "Sleeping Lion",
+              "grade": "9b",
+              "year": 2024,
               "style": "redpoint",
               "fa": false,
-              "climbing_history_climb_id": 1691
+              "climbing_history_climb_id": 2449
+            },
+            {
+              "discipline": "sport",
+              "route": "Move",
+              "grade": "9b",
+              "year": 2024,
+              "style": "redpoint",
+              "fa": false,
+              "climbing_history_climb_id": 474
+            },
+            {
+              "discipline": "sport",
+              "route": "Baby Cakes",
+              "grade": "9a",
+              "year": 2026,
+              "style": "flash",
+              "fa": false,
+              "climbing_history_climb_id": 3866
+            },
+            {
+              "discipline": "sport",
+              "route": "Mr. Big",
+              "grade": "9a",
+              "year": 2025,
+              "style": "flash",
+              "fa": false,
+              "climbing_history_climb_id": 1009
+            },
+            {
+              "discipline": "sport",
+              "route": "Nadesdja",
+              "grade": "8c+",
+              "year": 2026,
+              "style": "onsight",
+              "fa": false,
+              "climbing_history_climb_id": 7209
+            },
+            {
+              "discipline": "sport",
+              "route": "Dévers Sévère",
+              "grade": "8c+",
+              "year": 2025,
+              "style": "onsight",
+              "fa": false,
+              "climbing_history_climb_id": 2218
             }
           ],
-          "rank": 15
+          "rank": 17
         },
         {
           "name": "Stefano Ghisolfi",
@@ -12823,127 +13272,7 @@
               "climbing_history_climb_id": 550
             }
           ],
-          "rank": 16
-        },
-        {
-          "name": "Alex Megos",
-          "climbing_history_id": 472,
-          "score": 53.75,
-          "redpoint_score": 51.77,
-          "flash_score": 1.98,
-          "scoring_send_count": 6,
-          "scoring_flash_count": 4,
-          "total_qualifying_sends": 6,
-          "total_qualifying_flashes": 4,
-          "hardest_send": {
-            "route": "Change",
-            "grade": "9b+",
-            "year": 2024,
-            "fa": false,
-            "style": "redpoint",
-            "discipline": "sport"
-          },
-          "hardest_flash": {
-            "route": "Baby Cakes",
-            "grade": "9a",
-            "year": 2026,
-            "fa": false,
-            "style": "flash",
-            "discipline": "sport"
-          },
-          "scoring_sends": [
-            {
-              "discipline": "sport",
-              "route": "Change",
-              "grade": "9b+",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 469
-            },
-            {
-              "discipline": "sport",
-              "route": "Le Bruit de l’Acid",
-              "grade": "9b",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 5170
-            },
-            {
-              "discipline": "sport",
-              "route": "Slice of Heaven",
-              "grade": "9b",
-              "year": 2026,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 8459
-            },
-            {
-              "discipline": "sport",
-              "route": "Tuareg Blanco",
-              "grade": "9b",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": true,
-              "climbing_history_climb_id": 4492
-            },
-            {
-              "discipline": "sport",
-              "route": "Sleeping Lion",
-              "grade": "9b",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 2449
-            },
-            {
-              "discipline": "sport",
-              "route": "Move",
-              "grade": "9b",
-              "year": 2024,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 474
-            },
-            {
-              "discipline": "sport",
-              "route": "Baby Cakes",
-              "grade": "9a",
-              "year": 2026,
-              "style": "flash",
-              "fa": false,
-              "climbing_history_climb_id": 3866
-            },
-            {
-              "discipline": "sport",
-              "route": "Mr. Big",
-              "grade": "9a",
-              "year": 2025,
-              "style": "flash",
-              "fa": false,
-              "climbing_history_climb_id": 1009
-            },
-            {
-              "discipline": "sport",
-              "route": "Nadesdja",
-              "grade": "8c+",
-              "year": 2026,
-              "style": "onsight",
-              "fa": false,
-              "climbing_history_climb_id": 7209
-            },
-            {
-              "discipline": "sport",
-              "route": "Dévers Sévère",
-              "grade": "8c+",
-              "year": 2025,
-              "style": "onsight",
-              "fa": false,
-              "climbing_history_climb_id": 2218
-            }
-          ],
-          "rank": 17
+          "rank": 18
         },
         {
           "name": "Nicolai Užnik",
@@ -13018,7 +13347,7 @@
               "climbing_history_climb_id": 3408
             }
           ],
-          "rank": 18
+          "rank": 19
         },
         {
           "name": "Adam Shahar",
@@ -13068,7 +13397,7 @@
               "climbing_history_climb_id": 1151
             }
           ],
-          "rank": 19
+          "rank": 20
         },
         {
           "name": "Beckett Hsin",
@@ -13118,7 +13447,7 @@
               "climbing_history_climb_id": 1091
             }
           ],
-          "rank": 20
+          "rank": 21
         },
         {
           "name": "Simone Tentori",
@@ -13186,7 +13515,7 @@
               "climbing_history_climb_id": 1132
             }
           ],
-          "rank": 21
+          "rank": 22
         },
         {
           "name": "Jules Marchaland",
@@ -13252,7 +13581,7 @@
               "climbing_history_climb_id": 1343
             }
           ],
-          "rank": 22
+          "rank": 23
         },
         {
           "name": "Nathan Williams",
@@ -13291,47 +13620,6 @@
               "style": "redpoint",
               "fa": false,
               "climbing_history_climb_id": 1091
-            }
-          ],
-          "rank": 23
-        },
-        {
-          "name": "Ryuichi Murai",
-          "climbing_history_id": 673,
-          "score": 36.0,
-          "redpoint_score": 36.0,
-          "flash_score": 0,
-          "scoring_send_count": 2,
-          "scoring_flash_count": 0,
-          "total_qualifying_sends": 2,
-          "total_qualifying_flashes": 0,
-          "hardest_send": {
-            "route": "Return of the Sleepwalker",
-            "grade": "9A",
-            "year": 2025,
-            "fa": false,
-            "style": "redpoint",
-            "discipline": "boulder"
-          },
-          "hardest_flash": null,
-          "scoring_sends": [
-            {
-              "discipline": "boulder",
-              "route": "Return of the Sleepwalker",
-              "grade": "9A",
-              "year": 2025,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 1116
-            },
-            {
-              "discipline": "boulder",
-              "route": "Livin' Large",
-              "grade": "8C+",
-              "year": 2023,
-              "style": "redpoint",
-              "fa": false,
-              "climbing_history_climb_id": 850
             }
           ],
           "rank": 24

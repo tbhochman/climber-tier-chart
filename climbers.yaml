@@ -43,6 +43,13 @@ climbers:
   climbing_history_id: 467
   sends:
   - discipline: sport
+    route: Huga Chaga
+    grade: 9b+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8690
+  - discipline: sport
     route: Big Twin
     grade: 9a+
     year: 2026
@@ -106,6 +113,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 7347
   - discipline: boulder
+    route: Hide and Sick
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 4150
+  - discipline: boulder
     route: Knockman
     grade: 8B+
     year: 2026
@@ -127,6 +141,20 @@ climbers:
     fa: true
     climbing_history_climb_id: 8206
   - discipline: boulder
+    route: Vertical Art
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8661
+  - discipline: boulder
+    route: Scettro
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8656
+  - discipline: boulder
     route: Soudain Seul
     grade: 9A
     year: 2025
@@ -140,6 +168,13 @@ climbers:
     style: redpoint
     fa: true
     climbing_history_climb_id: 6654
+  - discipline: boulder
+    route: The Big Island
+    grade: 8C
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 109
   - discipline: boulder
     route: Pinch Power sit
     grade: 8C
@@ -183,19 +218,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 3698
   - discipline: boulder
-    route: Elemental
-    grade: 8B+
-    year: 2025
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 4670
-  - discipline: boulder
     route: El Elegido
     grade: 8B+
     year: 2025
     style: flash
     fa: false
     climbing_history_climb_id: 1768
+  - discipline: boulder
+    route: Elemental
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 4670
   - discipline: boulder
     route: La Ligne de Bête
     grade: 8B+
@@ -210,6 +245,20 @@ climbers:
     style: flash
     fa: false
     climbing_history_climb_id: 2522
+  - discipline: boulder
+    route: Naplivu Na Vaše Hroby SD
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8663
+  - discipline: boulder
+    route: Zlatý Drak SD
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8662
   - discipline: boulder
     route: Atom
     grade: 8B+
@@ -266,13 +315,6 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 3809
-  - discipline: boulder
-    route: Luftig kö till nålens öga
-    grade: 8B+
-    year: 2024
-    style: flash
-    fa: false
-    climbing_history_climb_id: 3261
   - discipline: boulder
     route: Konec Světa
     grade: 8B+
@@ -624,19 +666,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 1893
   - discipline: boulder
-    route: Nunavut
-    grade: 8C
-    year: 2019
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 3421
-  - discipline: boulder
     route: Pučmeloun
     grade: 8C
     year: 2019
     style: redpoint
     fa: true
     climbing_history_climb_id: 3422
+  - discipline: boulder
+    route: Nunavut
+    grade: 8C
+    year: 2019
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 3421
   - discipline: sport
     route: Eagle-4
     grade: 9b
@@ -925,6 +967,13 @@ climbers:
     fa: true
     climbing_history_climb_id: 5810
   - discipline: sport
+    route: Geocache
+    grade: 9a
+    year: 2016
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8685
+  - discipline: sport
     route: The Right of Passage
     grade: 9a
     year: 2016
@@ -1086,19 +1135,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 8039
   - discipline: sport
-    route: La Prophétie des Grenouilles
-    grade: 9a
-    year: 2014
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 5330
-  - discipline: sport
     route: TCT
     grade: 9a
     year: 2014
     style: onsight
     fa: false
     climbing_history_climb_id: 593
+  - discipline: sport
+    route: La Prophétie des Grenouilles
+    grade: 9a
+    year: 2014
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 5330
   - discipline: sport
     route: Le Super Plafond
     grade: 8c+
@@ -1359,13 +1408,6 @@ climbers:
     fa: true
     climbing_history_climb_id: 7651
   - discipline: sport
-    route: The Golden Ticket
-    grade: 8c+
-    year: 2012
-    style: onsight
-    fa: false
-    climbing_history_climb_id: 1333
-  - discipline: sport
     route: Twenty Four Karats
     grade: 8c+
     year: 2012
@@ -1379,6 +1421,13 @@ climbers:
     style: onsight
     fa: false
     climbing_history_climb_id: 1334
+  - discipline: sport
+    route: The Golden Ticket
+    grade: 8c+
+    year: 2012
+    style: onsight
+    fa: false
+    climbing_history_climb_id: 1333
   - discipline: boulder
     route: Blood Redemption
     grade: 8B+
@@ -1856,6 +1905,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 3108
   - discipline: sport
+    route: 21 Times Tha Pain
+    grade: 8c+
+    year: 2007
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8684
+  - discipline: sport
     route: Speed
     grade: 8c+
     year: 2007
@@ -2030,6 +2086,20 @@ climbers:
   climbing_history_id: 227
   sends:
   - discipline: boulder
+    route: The Nth Degree
+    grade: 9A+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 6440
+  - discipline: boulder
+    route: Mistillery
+    grade: 9A
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 7059
+  - discipline: boulder
     route: Scaredy Cat
     grade: 8C
     year: 2026
@@ -2058,19 +2128,19 @@ climbers:
     fa: true
     climbing_history_climb_id: 8479
   - discipline: boulder
-    route: Break of Room
-    grade: 8B+
-    year: 2026
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 5218
-  - discipline: boulder
     route: Slime and Reason
     grade: 8B+
     year: 2026
     style: redpoint
     fa: true
     climbing_history_climb_id: 5302
+  - discipline: boulder
+    route: Break of Room
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 5218
   - discipline: boulder
     route: The Bee’s Knees
     grade: 8B+
@@ -2100,19 +2170,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 2977
   - discipline: boulder
-    route: The Origin SDS
-    grade: 8C
-    year: 2025
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 1198
-  - discipline: boulder
     route: Poseidon's Wrath
     grade: 8C
     year: 2025
     style: redpoint
     fa: false
     climbing_history_climb_id: 2705
+  - discipline: boulder
+    route: The Origin SDS
+    grade: 8C
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1198
   - discipline: boulder
     route: A Long Way for a Little Guy
     grade: 8C
@@ -2128,19 +2198,19 @@ climbers:
     fa: true
     climbing_history_climb_id: 5475
   - discipline: boulder
-    route: The Rookery
-    grade: 8B+
-    year: 2025
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 2961
-  - discipline: boulder
     route: Tempest in a Teapot
     grade: 8B+
     year: 2025
     style: redpoint
     fa: false
     climbing_history_climb_id: 2413
+  - discipline: boulder
+    route: The Rookery
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2961
   - discipline: boulder
     route: Bügeleisen
     grade: 8B+
@@ -2191,13 +2261,6 @@ climbers:
     fa: false
     climbing_history_climb_id: 1940
   - discipline: boulder
-    route: Raven's Master
-    grade: 8B+
-    year: 2024
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 7884
-  - discipline: boulder
     route: Gaston LeGume
     grade: 8B+
     year: 2024
@@ -2212,12 +2275,26 @@ climbers:
     fa: false
     climbing_history_climb_id: 5050
   - discipline: boulder
+    route: Raven's Master
+    grade: 8B+
+    year: 2024
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 7884
+  - discipline: boulder
     route: Ninjutsu
     grade: 8B+
     year: 2024
     style: redpoint
     fa: false
     climbing_history_climb_id: 3364
+  - discipline: boulder
+    route: Afterlife
+    grade: 8B+
+    year: 2024
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 3970
   - discipline: boulder
     route: Tunnel Full of Goats
     grade: 8B+
@@ -2226,13 +2303,6 @@ climbers:
     fa: true
     climbing_history_climb_id: 4156
   - discipline: boulder
-    route: Valhalla
-    grade: 8B+
-    year: 2024
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 3971
-  - discipline: boulder
     route: Bob Ross
     grade: 8B+
     year: 2024
@@ -2240,12 +2310,12 @@ climbers:
     fa: true
     climbing_history_climb_id: 4135
   - discipline: boulder
-    route: Afterlife
+    route: Valhalla
     grade: 8B+
     year: 2024
     style: redpoint
     fa: true
-    climbing_history_climb_id: 3970
+    climbing_history_climb_id: 3971
   - discipline: boulder
     route: Tartarus
     grade: 8B+
@@ -2282,19 +2352,19 @@ climbers:
     fa: true
     climbing_history_climb_id: 2764
   - discipline: boulder
-    route: Crescendo
-    grade: 8B+
-    year: 2023
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 1967
-  - discipline: boulder
     route: Hazel Grace
     grade: 8B+
     year: 2023
     style: redpoint
     fa: false
     climbing_history_climb_id: 1138
+  - discipline: boulder
+    route: Crescendo
+    grade: 8B+
+    year: 2023
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1967
   - discipline: boulder
     route: Off the Wagon
     grade: 8B+
@@ -2536,6 +2606,13 @@ climbers:
 - name: Ainhize Belar
   climbing_history_id: 1590
   sends:
+  - discipline: sport
+    route: La Planta de Shiva
+    grade: 9b
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 492
   - discipline: sport
     route: Zeleputza
     grade: 9a+
@@ -2850,12 +2927,26 @@ climbers:
     fa: false
     climbing_history_climb_id: 2011
   - discipline: sport
+    route: La Planta de Shiva
+    grade: 9b
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 492
+  - discipline: sport
     route: El Subnormal del Antihydral R2
     grade: 9a+
     year: 2026
     style: redpoint
     fa: true
     climbing_history_climb_id: 4482
+  - discipline: sport
+    route: Selene Permanente
+    grade: 9a+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 6133
   - discipline: sport
     route: La Gayola Perfecta
     grade: 9a+
@@ -2864,12 +2955,12 @@ climbers:
     fa: true
     climbing_history_climb_id: 7779
   - discipline: sport
-    route: Selene Permanente
+    route: Chilam Balam
     grade: 9a+
     year: 2026
     style: redpoint
     fa: false
-    climbing_history_climb_id: 6133
+    climbing_history_climb_id: 789
   - discipline: sport
     route: Directo al Blanco
     grade: 8c+
@@ -2937,6 +3028,13 @@ climbers:
     fa: true
     climbing_history_climb_id: 8459
   - discipline: sport
+    route: Artaburu
+    grade: 9b
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1572
+  - discipline: sport
     route: Rapture of the Deep
     grade: 9a+
     year: 2026
@@ -2964,6 +3062,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 1650
+  - discipline: sport
+    route: Nothing But Sunshine
+    grade: 8c+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8695
   - discipline: boulder
     route: La Force du Destin
     grade: 8B+
@@ -3140,19 +3245,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 2447
   - discipline: boulder
-    route: Shantaram
-    grade: 8B+
-    year: 2023
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 4293
-  - discipline: boulder
     route: Når hyenene våkner
     grade: 8B+
     year: 2023
     style: redpoint
     fa: false
     climbing_history_climb_id: 4654
+  - discipline: boulder
+    route: Shantaram
+    grade: 8B+
+    year: 2023
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 4293
   - discipline: boulder
     route: Wolverine
     grade: 8B+
@@ -3175,6 +3280,13 @@ climbers:
     fa: true
     climbing_history_climb_id: 2117
   - discipline: sport
+    route: Chan Chan Bastards
+    grade: 9a+
+    year: 2022
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 2213
+  - discipline: sport
     route: The Journey
     grade: 9a+
     year: 2022
@@ -3195,13 +3307,6 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 2152
-  - discipline: sport
-    route: Chan Chan Bastards
-    grade: 9a+
-    year: 2022
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 2213
   - discipline: sport
     route: Le Cadafist
     grade: 9a
@@ -3399,12 +3504,12 @@ climbers:
     fa: false
     climbing_history_climb_id: 2005
   - discipline: sport
-    route: Space Lap
+    route: Unplugged
     grade: 9a
     year: 2017
     style: redpoint
     fa: false
-    climbing_history_climb_id: 4694
+    climbing_history_climb_id: 4185
   - discipline: sport
     route: Comeback Kid
     grade: 9a
@@ -3413,13 +3518,6 @@ climbers:
     fa: false
     climbing_history_climb_id: 4798
   - discipline: sport
-    route: Matador
-    grade: 9a
-    year: 2017
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 4797
-  - discipline: sport
     route: The Man That Follows Hell
     grade: 9a
     year: 2017
@@ -3427,12 +3525,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 4852
   - discipline: sport
-    route: Unplugged
+    route: Matador
     grade: 9a
     year: 2017
     style: redpoint
     fa: false
-    climbing_history_climb_id: 4185
+    climbing_history_climb_id: 4797
+  - discipline: sport
+    route: Space Lap
+    grade: 9a
+    year: 2017
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 4694
   - discipline: sport
     route: TCT
     grade: 9a
@@ -3539,12 +3644,12 @@ climbers:
     fa: false
     climbing_history_climb_id: 1434
   - discipline: sport
-    route: House of Shock
+    route: The Essential
     grade: 9a
     year: 2016
     style: redpoint
     fa: false
-    climbing_history_climb_id: 4111
+    climbing_history_climb_id: 4697
   - discipline: sport
     route: Black Label
     grade: 9a
@@ -3553,12 +3658,12 @@ climbers:
     fa: false
     climbing_history_climb_id: 7831
   - discipline: sport
-    route: The Essential
+    route: House of Shock
     grade: 9a
     year: 2016
     style: redpoint
     fa: false
-    climbing_history_climb_id: 4697
+    climbing_history_climb_id: 4111
   - discipline: sport
     route: Asklepios
     grade: 8c+
@@ -3587,6 +3692,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 67
+  - discipline: sport
+    route: 21 Times Tha Pain
+    grade: 8c+
+    year: 2016
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8684
   - discipline: boulder
     route: Jon Assis
     grade: 8B+
@@ -3629,6 +3741,13 @@ climbers:
     style: redpoint
     fa: true
     climbing_history_climb_id: 565
+  - discipline: sport
+    route: Geocache
+    grade: 9a
+    year: 2015
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8685
   - discipline: sport
     route: Schweinebaumeln
     grade: 9a
@@ -3728,19 +3847,19 @@ climbers:
     fa: true
     climbing_history_climb_id: 1736
   - discipline: sport
-    route: Lucifer
-    grade: 8c+
-    year: 2013
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 2881
-  - discipline: sport
     route: The Golden Ticket
     grade: 8c+
     year: 2013
     style: redpoint
     fa: false
     climbing_history_climb_id: 1333
+  - discipline: sport
+    route: Lucifer
+    grade: 8c+
+    year: 2013
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2881
   - discipline: boulder
     route: Das Pumpenhausen
     grade: 8B+
@@ -3770,19 +3889,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 1334
   - discipline: sport
-    route: La Ley Indignata
-    grade: 9a
-    year: null
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 1111
-  - discipline: sport
     route: El Potro
     grade: 9a
     year: null
     style: redpoint
     fa: false
     climbing_history_climb_id: 1065
+  - discipline: sport
+    route: La Ley Indignata
+    grade: 9a
+    year: null
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 1111
 - name: Alexander Feichter
   climbing_history_id: 978
   sends:
@@ -4337,19 +4456,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 850
   - discipline: boulder
-    route: Bélial
-    grade: 8C
-    year: 2026
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 1501
-  - discipline: boulder
     route: The Big Island
     grade: 8C
     year: 2026
     style: redpoint
     fa: false
     climbing_history_climb_id: 109
+  - discipline: boulder
+    route: Bélial
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1501
   - discipline: boulder
     route: The Smile
     grade: 8C
@@ -4416,6 +4535,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 2451
+  - discipline: boulder
+    route: Vertical Art
+    grade: 8B+
+    year: 2023
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8661
 - name: Austin Hoyt
   climbing_history_id: 1672
   sends:
@@ -4626,19 +4752,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 4986
   - discipline: boulder
-    route: Gojira
-    grade: 8C
-    year: 2025
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 6447
-  - discipline: boulder
     route: Don't Fear the Reaper
     grade: 8C
     year: 2025
     style: redpoint
     fa: true
     climbing_history_climb_id: 6448
+  - discipline: boulder
+    route: Gojira
+    grade: 8C
+    year: 2025
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 6447
   - discipline: boulder
     route: Seventh Circle
     grade: 8B+
@@ -4667,6 +4793,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 3905
+  - discipline: boulder
+    route: Shakey Warrior
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 5574
   - discipline: boulder
     route: Citrine
     grade: 8B+
@@ -5017,6 +5150,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 2753
   - discipline: boulder
+    route: Tron
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1155
+  - discipline: boulder
     route: Creature from the Black Lagoon
     grade: 8C+
     year: 2025
@@ -5096,6 +5236,20 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 4334
+  - discipline: boulder
+    route: The Doors of Perception
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2928
+  - discipline: boulder
+    route: Transience
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3936
   - discipline: sport
     route: Life of Villains
     grade: 9a
@@ -5239,19 +5393,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 1285
   - discipline: boulder
-    route: Sound of Violence
-    grade: 8C
-    year: 2024
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 1206
-  - discipline: boulder
     route: Pegasus
     grade: 8C
     year: 2024
     style: redpoint
     fa: false
     climbing_history_climb_id: 1092
+  - discipline: boulder
+    route: Sound of Violence
+    grade: 8C
+    year: 2024
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1206
   - discipline: boulder
     route: Paint it Black
     grade: 8C
@@ -5792,6 +5946,20 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 849
+  - discipline: boulder
+    route: The Big Island
+    grade: 8C
+    year: 2020
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 109
+  - discipline: boulder
+    route: Vertical Art
+    grade: 8B+
+    year: 2019
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8661
 - name: Carlo Traversi
   climbing_history_id: 770
   sends:
@@ -6089,19 +6257,19 @@ climbers:
     fa: true
     climbing_history_climb_id: 3006
   - discipline: boulder
-    route: Hypothèse (assis)
-    grade: 8C+
-    year: 2019
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 1549
-  - discipline: boulder
     route: No Kpote Only
     grade: 8C+
     year: 2019
     style: redpoint
     fa: true
     climbing_history_climb_id: 827
+  - discipline: boulder
+    route: Hypothèse (assis)
+    grade: 8C+
+    year: 2019
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 1549
   - discipline: boulder
     route: Crépitement Vôtre
     grade: 8B+
@@ -6187,6 +6355,13 @@ climbers:
     fa: true
     climbing_history_climb_id: 7247
   - discipline: boulder
+    route: Ôte-moi d'un Doigt
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 7240
+  - discipline: boulder
     route: Gecko (assis)
     grade: 8B+
     year: null
@@ -6207,13 +6382,6 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 2150
-  - discipline: boulder
-    route: Ôte-moi d'un Doigt
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 7240
 - name: Charlotte Durif
   climbing_history_id: 1001
   sends:
@@ -6399,19 +6567,19 @@ climbers:
     fa: true
     climbing_history_climb_id: 2334
   - discipline: sport
-    route: Barrakito Puro y Dur
-    grade: 8c+
-    year: 2010
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3623
-  - discipline: sport
     route: Spicy Noodle
     grade: 8c+
     year: 2010
     style: redpoint
     fa: true
     climbing_history_climb_id: 78
+  - discipline: sport
+    route: Barrakito Puro y Dur
+    grade: 8c+
+    year: 2010
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3623
   - discipline: sport
     route: Neanderthal
     grade: 9b
@@ -6668,7 +6836,7 @@ climbers:
     climbing_history_climb_id: 7142
   - discipline: boulder
     route: Gateway
-    grade: 8C
+    grade: 8B+
     year: 2026
     style: redpoint
     fa: false
@@ -7213,6 +7381,55 @@ climbers:
     style: redpoint
     fa: true
     climbing_history_climb_id: 6702
+  - discipline: boulder
+    route: Covenant
+    grade: 8B+
+    year: 2017
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8723
+  - discipline: boulder
+    route: Kan Nabi
+    grade: 8B+
+    year: 2017
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8721
+  - discipline: boulder
+    route: Danshari
+    grade: 8B+
+    year: 2017
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8731
+  - discipline: boulder
+    route: Paradigm
+    grade: 8B+
+    year: 2017
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8730
+  - discipline: boulder
+    route: Nami No Aya
+    grade: 8B+
+    year: 2017
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8729
+  - discipline: boulder
+    route: Distress
+    grade: 8B+
+    year: 2017
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8728
+  - discipline: boulder
+    route: Yokuto
+    grade: 8B+
+    year: 2017
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 6402
   - discipline: sport
     route: Corona
     grade: 9a+
@@ -7234,6 +7451,13 @@ climbers:
     style: redpoint
     fa: true
     climbing_history_climb_id: 1724
+  - discipline: boulder
+    route: Isolado
+    grade: 8B+
+    year: 2016
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8727
   - discipline: boulder
     route: Vanitas
     grade: 8C
@@ -7346,6 +7570,13 @@ climbers:
     style: redpoint
     fa: true
     climbing_history_climb_id: 4427
+  - discipline: sport
+    route: 21 Times Tha Pain
+    grade: 8c+
+    year: 2008
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8684
   - discipline: sport
     route: Kawaschuwu
     grade: 8c+
@@ -7772,13 +8003,6 @@ climbers:
     fa: true
     climbing_history_climb_id: 7408
   - discipline: boulder
-    route: Gateway
-    grade: 8C
-    year: 2026
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 2632
-  - discipline: boulder
     route: Banana Slap Sit
     grade: 8B+
     year: 2026
@@ -7792,6 +8016,20 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 2753
+  - discipline: boulder
+    route: Gateway
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2632
+  - discipline: boulder
+    route: Loved by Few Hated by Many Low
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8671
   - discipline: boulder
     route: Ninja Skills
     grade: 8B+
@@ -8066,7 +8304,7 @@ climbers:
     fa: false
     climbing_history_climb_id: 106
   - discipline: boulder
-    route: Pirate's Code
+    route: The Pirate's Code
     grade: 8C
     year: 2018
     style: redpoint
@@ -8220,6 +8458,13 @@ climbers:
     fa: true
     climbing_history_climb_id: 103
   - discipline: boulder
+    route: Bonsai
+    grade: 8B+
+    year: 2015
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8716
+  - discipline: boulder
     route: NEM
     grade: 8B+
     year: 2015
@@ -8233,6 +8478,13 @@ climbers:
     style: redpoint
     fa: true
     climbing_history_climb_id: 1654
+  - discipline: boulder
+    route: Shakey Warrior
+    grade: 8B+
+    year: 2015
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 5574
   - discipline: boulder
     route: El Diablo
     grade: 8C
@@ -8297,7 +8549,7 @@ climbers:
     fa: true
     climbing_history_climb_id: 5625
   - discipline: boulder
-    route: The Ice Knife SDS
+    route: The Ice Knife sit
     grade: 8C+
     year: 2013
     style: redpoint
@@ -8612,6 +8864,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 5286
   - discipline: boulder
+    route: Crook by the Book
+    grade: 8B+
+    year: 2010
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8711
+  - discipline: boulder
     route: Bloody Mary
     grade: 8B+
     year: 2009
@@ -8717,19 +8976,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 3933
   - discipline: boulder
-    route: The Reckoning
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3480
-  - discipline: boulder
     route: Squalo Bianco
     grade: 8B+
     year: null
     style: redpoint
     fa: false
     climbing_history_climb_id: 1827
+  - discipline: boulder
+    route: The Reckoning
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3480
 - name: Dave Graham
   climbing_history_id: 503
   sends:
@@ -8754,6 +9013,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 8014
+  - discipline: boulder
+    route: Loved by Few Hated by Many Low
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8671
   - discipline: boulder
     route: Curve Ball
     grade: 8C+
@@ -9168,6 +9434,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 3263
   - discipline: boulder
+    route: Crook by the Book
+    grade: 8B+
+    year: 2011
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8711
+  - discipline: boulder
     route: Occam's Razor
     grade: 8B+
     year: 2011
@@ -9437,19 +9710,19 @@ climbers:
   climbing_history_id: 897
   sends:
   - discipline: boulder
-    route: Hazel Grace Low
-    grade: 8C
-    year: 2026
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 1307
-  - discipline: boulder
     route: Adularia
     grade: 8C
     year: 2026
     style: redpoint
     fa: false
     climbing_history_climb_id: 2848
+  - discipline: boulder
+    route: Hazel Grace Low
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1307
   - discipline: boulder
     route: Child of Hell
     grade: 8C
@@ -9458,12 +9731,26 @@ climbers:
     fa: false
     climbing_history_climb_id: 2115
   - discipline: boulder
+    route: La Force Tranquille
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 837
+  - discipline: boulder
     route: Hazel Grace
     grade: 8B+
     year: 2026
     style: redpoint
     fa: false
     climbing_history_climb_id: 1138
+  - discipline: boulder
+    route: Big G
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 5983
   - discipline: boulder
     route: Quiet Storm
     grade: 8B+
@@ -9548,6 +9835,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 5270
+  - discipline: boulder
+    route: Dreamtime
+    grade: 8C
+    year: 2018
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1139
   - discipline: sport
     route: La Rambla
     grade: 9a+
@@ -9562,6 +9856,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 515
+  - discipline: boulder
+    route: Oliphant's Dawn
+    grade: 8B+
+    year: 2015
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 508
   - discipline: sport
     route: The Elder Statesman
     grade: 9a
@@ -9622,6 +9923,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 2847
   - discipline: boulder
+    route: Echo Chamber
+    grade: 8B+
+    year: 2023
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 3913
+  - discipline: boulder
     route: Ode to the Modern Man
     grade: 8B+
     year: 2021
@@ -9663,13 +9971,6 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 443
-  - discipline: boulder
-    route: Echo Chamber
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 3913
 - name: Davide Bassotto
   climbing_history_id: 2196
   sends:
@@ -9687,6 +9988,23 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 1133
+- name: Dayan Akhtar
+  climbing_history_id: 3515
+  sends:
+  - discipline: boulder
+    route: Return of the Sleepwalker
+    grade: 9A
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1116
+  - discipline: boulder
+    route: Sleepwalker
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 825
 - name: Diego Cameroni
   climbing_history_id: 1642
   sends:
@@ -9945,13 +10263,6 @@ climbers:
     fa: true
     climbing_history_climb_id: 6600
   - discipline: boulder
-    route: Gateway
-    grade: 8C
-    year: 2023
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 2632
-  - discipline: boulder
     route: Maxwell's Demon
     grade: 8B+
     year: 2023
@@ -9980,6 +10291,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 842
   - discipline: boulder
+    route: Gateway
+    grade: 8B+
+    year: 2023
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 2632
+  - discipline: boulder
     route: Distortion
     grade: 8C+
     year: 2022
@@ -9987,7 +10305,7 @@ climbers:
     fa: true
     climbing_history_climb_id: 2001
   - discipline: boulder
-    route: The Ice Knife SDS
+    route: The Ice Knife sit
     grade: 8C+
     year: 2022
     style: redpoint
@@ -10246,12 +10564,26 @@ climbers:
     fa: true
     climbing_history_climb_id: 2249
   - discipline: boulder
-    route: When Life Gives You Lemons Low
+    route: Ode to the Modern Man
     grade: 8B+
     year: null
     style: redpoint
     fa: false
-    climbing_history_climb_id: 3921
+    climbing_history_climb_id: 3907
+  - discipline: boulder
+    route: The Grey
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3461
+  - discipline: boulder
+    route: Shadow Walker
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3896
   - discipline: boulder
     route: Insurgency
     grade: 8B+
@@ -10267,26 +10599,12 @@ climbers:
     fa: false
     climbing_history_climb_id: 3789
   - discipline: boulder
-    route: Shadow Walker
+    route: When Life Gives You Lemons Low
     grade: 8B+
     year: null
     style: redpoint
     fa: false
-    climbing_history_climb_id: 3896
-  - discipline: boulder
-    route: The Grey
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3461
-  - discipline: boulder
-    route: Ode to the Modern Man
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3907
+    climbing_history_climb_id: 3921
 - name: Dylan Barks
   climbing_history_id: 1026
   sends:
@@ -10489,13 +10807,6 @@ climbers:
   climbing_history_id: 2402
   sends:
   - discipline: boulder
-    route: Up In Smoke
-    grade: 8B+
-    year: 2026
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3103
-  - discipline: boulder
     route: Insurgency
     grade: 8B+
     year: 2026
@@ -10523,6 +10834,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 825
+  - discipline: boulder
+    route: Up In Smoke
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3103
   - discipline: boulder
     route: Trieste
     grade: 8B+
@@ -10646,19 +10964,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 2195
   - discipline: sport
-    route: Ultimo Tango a Zagarolo
-    grade: 9a+
-    year: 2021
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 6934
-  - discipline: sport
     route: Ten
     grade: 9a+
     year: 2021
     style: redpoint
     fa: true
     climbing_history_climb_id: 6933
+  - discipline: sport
+    route: Ultimo Tango a Zagarolo
+    grade: 9a+
+    year: 2021
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 6934
   - discipline: boulder
     route: Gioia
     grade: 8C+
@@ -10708,6 +11026,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 1152
+  - discipline: boulder
+    route: Gliese 581
+    grade: 8B+
+    year: 2021
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 6370
   - discipline: boulder
     route: Optimus Prime
     grade: 8B+
@@ -11182,6 +11507,13 @@ climbers:
   climbing_history_id: 2132
   sends:
   - discipline: boulder
+    route: Paint it Black
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 846
+  - discipline: boulder
     route: The Grey
     grade: 8B+
     year: 2025
@@ -11393,6 +11725,20 @@ climbers:
 - name: Filip Schenk
   climbing_history_id: 3407
   sends:
+  - discipline: sport
+    route: Naturalmente
+    grade: 9a+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8020
+  - discipline: sport
+    route: Mangarbo Original
+    grade: 9a+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8746
   - discipline: sport
     route: Vivi Si Muore
     grade: 9a
@@ -11749,6 +12095,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 113
   - discipline: boulder
+    route: Gliese 581
+    grade: 8B+
+    year: 2015
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 6370
+  - discipline: boulder
     route: The Story of Two Worlds
     grade: 8C
     year: 2014
@@ -11838,6 +12191,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 3955
+  - discipline: sport
+    route: Naturalmente
+    grade: 9a+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8020
   - discipline: sport
     route: The Famous Gem
     grade: 9a
@@ -11947,6 +12307,13 @@ climbers:
     fa: true
     climbing_history_climb_id: 7674
   - discipline: boulder
+    route: Learning Curve
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8815
+  - discipline: boulder
     route: Curve Ball
     grade: 8C+
     year: 2025
@@ -11954,19 +12321,19 @@ climbers:
     fa: true
     climbing_history_climb_id: 4995
   - discipline: boulder
-    route: Eye in the Sky
-    grade: 8C
-    year: 2025
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 3342
-  - discipline: boulder
     route: Third Eye
     grade: 8C
     year: 2025
     style: redpoint
     fa: true
     climbing_history_climb_id: 3451
+  - discipline: boulder
+    route: Eye in the Sky
+    grade: 8C
+    year: 2025
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 3342
   - discipline: boulder
     route: Les Fleurs du Mal
     grade: 8C
@@ -12426,19 +12793,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 5252
   - discipline: boulder
+    route: No Additives (Post Break)
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3900
+  - discipline: boulder
     route: Hello Kitty SDS
     grade: 8B+
     year: null
     style: redpoint
     fa: true
     climbing_history_climb_id: 3945
-  - discipline: boulder
-    route: When Life Gives You Lemons Low
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 3921
   - discipline: boulder
     route: Bold As Love sit
     grade: 8B+
@@ -12447,12 +12814,12 @@ climbers:
     fa: false
     climbing_history_climb_id: 7836
   - discipline: boulder
-    route: No Additives (Post Break)
+    route: When Life Gives You Lemons Low
     grade: 8B+
     year: null
     style: redpoint
-    fa: false
-    climbing_history_climb_id: 3900
+    fa: true
+    climbing_history_climb_id: 3921
 - name: Guillermo Peinado
   climbing_history_id: 3410
   sends:
@@ -12480,6 +12847,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 3474
+  - discipline: sport
+    route: Silent Menace
+    grade: 8c+
+    year: 2026
+    style: flash
+    fa: false
+    climbing_history_climb_id: 8567
   - discipline: boulder
     route: Flower of Sulphur
     grade: 8C+
@@ -12801,6 +13175,20 @@ climbers:
     fa: false
     climbing_history_climb_id: 6734
   - discipline: boulder
+    route: Dreamtime
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1139
+  - discipline: boulder
+    route: The Story of Two Worlds
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 787
+  - discipline: boulder
     route: United
     grade: 8C+
     year: 2025
@@ -12881,19 +13269,19 @@ climbers:
     fa: true
     climbing_history_climb_id: 1573
   - discipline: sport
-    route: Harroputza
-    grade: 9a
-    year: 2013
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 6073
-  - discipline: sport
     route: Celedon
     grade: 9a
     year: 2013
     style: redpoint
     fa: true
     climbing_history_climb_id: 3935
+  - discipline: sport
+    route: Harroputza
+    grade: 9a
+    year: 2013
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 6073
   - discipline: sport
     route: Demencia Senil
     grade: 9a+
@@ -13051,19 +13439,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 4684
   - discipline: boulder
-    route: Backside Blowout
-    grade: 8B+
-    year: 2025
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 4211
-  - discipline: boulder
     route: Room Service Low
     grade: 8B+
     year: 2025
     style: redpoint
     fa: false
     climbing_history_climb_id: 3864
+  - discipline: boulder
+    route: Backside Blowout
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 4211
   - discipline: boulder
     route: The Innocent Man
     grade: 8B+
@@ -13793,19 +14181,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 1156
   - discipline: boulder
-    route: Warpath
-    grade: 8B+
-    year: 2025
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 150
-  - discipline: boulder
     route: No Peace
     grade: 8B+
     year: 2025
     style: redpoint
     fa: false
     climbing_history_climb_id: 5165
+  - discipline: boulder
+    route: Warpath
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 150
   - discipline: sport
     route: Full Metal Brisket
     grade: 9a+
@@ -13844,6 +14232,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 4052
+  - discipline: sport
+    route: Omen Nomen
+    grade: 9a
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 6452
   - discipline: sport
     route: Papichulo
     grade: 9a+
@@ -13914,12 +14309,33 @@ climbers:
     fa: true
     climbing_history_climb_id: 5168
   - discipline: boulder
+    route: Hall of the Gods
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8650
+  - discipline: boulder
     route: Oxbow
     grade: 8B+
     year: 2026
     style: redpoint
     fa: true
     climbing_history_climb_id: 4717
+  - discipline: boulder
+    route: Loved by Few Hated by Many Low
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8671
+  - discipline: boulder
+    route: Microchip
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8677
   - discipline: boulder
     route: The Dark Passenger
     grade: 8B+
@@ -13934,6 +14350,13 @@ climbers:
     style: redpoint
     fa: true
     climbing_history_climb_id: 2669
+  - discipline: boulder
+    route: Eye in the Sky
+    grade: 8C
+    year: 2024
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3342
   - discipline: boulder
     route: The New Abnormal
     grade: 8B+
@@ -14033,19 +14456,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 1715
   - discipline: boulder
-    route: Transience
-    grade: 8B+
-    year: 2020
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 3936
-  - discipline: boulder
     route: Show Your Scars
     grade: 8B+
     year: 2020
     style: redpoint
     fa: false
     climbing_history_climb_id: 1783
+  - discipline: boulder
+    route: Transience
+    grade: 8B+
+    year: 2020
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 3936
   - discipline: boulder
     route: Ephyra
     grade: 8C+
@@ -14137,6 +14560,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 3482
+  - discipline: boulder
+    route: Shakey Warrior
+    grade: 8B+
+    year: 2019
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 5574
   - discipline: boulder
     route: Red Bottom Sky
     grade: 8B+
@@ -14361,6 +14791,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 1157
+  - discipline: boulder
+    route: Bonsai
+    grade: 8B+
+    year: 2014
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8716
   - discipline: boulder
     route: Blood of a Young Wolf
     grade: 8B+
@@ -14593,6 +15030,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 1156
   - discipline: boulder
+    route: Crook by the Book
+    grade: 8B+
+    year: 2011
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8711
+  - discipline: boulder
     route: Aslan
     grade: 8B+
     year: 2010
@@ -14614,40 +15058,12 @@ climbers:
     fa: false
     climbing_history_climb_id: 2736
   - discipline: boulder
-    route: Eye in the Sky
-    grade: 8C
-    year: null
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3342
-  - discipline: boulder
-    route: Old Man Winter
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 2974
-  - discipline: boulder
     route: Tomba
     grade: 8B+
     year: null
     style: redpoint
     fa: true
     climbing_history_climb_id: 3626
-  - discipline: boulder
-    route: Line of Fire
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 3993
-  - discipline: boulder
-    route: La Guerra
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 3161
   - discipline: boulder
     route: Motorhead
     grade: 8B+
@@ -14669,6 +15085,27 @@ climbers:
     style: redpoint
     fa: true
     climbing_history_climb_id: 7459
+  - discipline: boulder
+    route: Line of Fire
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 3993
+  - discipline: boulder
+    route: Old Man Winter
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 2974
+  - discipline: boulder
+    route: La Guerra
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 3161
 - name: Jon Cardwell
   climbing_history_id: 838
   sends:
@@ -14844,6 +15281,13 @@ climbers:
     fa: true
     climbing_history_climb_id: 4624
   - discipline: sport
+    route: Amuchapocalypto
+    grade: 9a
+    year: 2025
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 6137
+  - discipline: sport
     route: Okachi
     grade: 9a+
     year: 2024
@@ -14858,19 +15302,19 @@ climbers:
     fa: true
     climbing_history_climb_id: 3449
   - discipline: sport
-    route: Delincuente Natural (extension)
-    grade: 9b
-    year: 2022
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 482
-  - discipline: sport
     route: El Picacho
     grade: 9b
     year: 2022
     style: redpoint
     fa: true
     climbing_history_climb_id: 3111
+  - discipline: sport
+    route: Delincuente Natural (extension)
+    grade: 9b
+    year: 2022
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 482
   - discipline: sport
     route: La Vie
     grade: 9b
@@ -14955,13 +15399,6 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 1959
-  - discipline: sport
-    route: Amuchapocalypto
-    grade: 9a
-    year: null
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 6137
 - name: Jonathan Siegrist
   climbing_history_id: 514
   sends:
@@ -14986,6 +15423,13 @@ climbers:
     style: redpoint
     fa: true
     climbing_history_climb_id: 7704
+  - discipline: sport
+    route: Burn the Wick
+    grade: 8c+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 10275
   - discipline: sport
     route: Erebor
     grade: 9b
@@ -15503,6 +15947,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 5181
+  - discipline: boulder
+    route: The Story of Two Worlds
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 787
   - discipline: boulder
     route: Street Fighter Sit
     grade: 8B+
@@ -16044,6 +16495,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 2428
+  - discipline: boulder
+    route: Hide and Sick
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 4150
   - discipline: sport
     route: Le Bruit de l’Acid
     grade: 9b
@@ -16247,6 +16705,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 2962
   - discipline: boulder
+    route: Ginga Tetsudou
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8668
+  - discipline: boulder
     route: Hōtō
     grade: 8B+
     year: 2026
@@ -16282,19 +16747,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 825
   - discipline: boulder
-    route: Bailout
-    grade: 8B+
-    year: 2025
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 6360
-  - discipline: boulder
     route: Phenomena
     grade: 8B+
     year: 2025
     style: redpoint
     fa: false
     climbing_history_climb_id: 2269
+  - discipline: boulder
+    route: Bailout
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 6360
   - discipline: boulder
     route: Decided
     grade: 8B+
@@ -16393,6 +16858,13 @@ climbers:
     style: redpoint
     fa: true
     climbing_history_climb_id: 4267
+  - discipline: boulder
+    route: Minerva
+    grade: 8B+
+    year: 2014
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 7276
   - discipline: boulder
     route: Byakudo
     grade: 8C
@@ -16505,19 +16977,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 3913
   - discipline: boulder
-    route: Hide and Sick
-    grade: 8B+
-    year: 2025
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 4150
-  - discipline: boulder
     route: Bügeleisen
     grade: 8B+
     year: 2025
     style: redpoint
     fa: false
     climbing_history_climb_id: 684
+  - discipline: boulder
+    route: Hide and Sick
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 4150
   - discipline: boulder
     route: Equanimity
     grade: 8C
@@ -16648,19 +17120,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 7276
   - discipline: boulder
-    route: Daishinmonkan
-    grade: 8B+
-    year: 2019
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 6394
-  - discipline: boulder
     route: Decided
     grade: 8B+
     year: 2019
     style: redpoint
     fa: false
     climbing_history_climb_id: 2811
+  - discipline: boulder
+    route: Daishinmonkan
+    grade: 8B+
+    year: 2019
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 6394
   - discipline: boulder
     route: Agartha
     grade: 8B+
@@ -16678,6 +17150,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 106
+  - discipline: boulder
+    route: Scavengers Reign Low
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8687
   - discipline: boulder
     route: The Dark Side
     grade: 8C+
@@ -16861,19 +17340,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 4290
   - discipline: boulder
-    route: Fūjin
-    grade: 8B+
-    year: 2020
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 6363
-  - discipline: boulder
     route: Takaki Mikura SD
     grade: 8B+
     year: 2020
     style: redpoint
     fa: false
     climbing_history_climb_id: 6362
+  - discipline: boulder
+    route: Fūjin
+    grade: 8B+
+    year: 2020
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 6363
   - discipline: boulder
     route: Monkey Wedding
     grade: 8C
@@ -17070,6 +17549,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 109
   - discipline: boulder
+    route: Vertical Art
+    grade: 8B+
+    year: 2021
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8661
+  - discipline: boulder
     route: Jack Under the Box
     grade: 8B+
     year: 2021
@@ -17240,6 +17726,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 3145
   - discipline: sport
+    route: Tecnoking
+    grade: 9a
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3311
+  - discipline: sport
     route: Niobe
     grade: 8c+
     year: 2026
@@ -17352,19 +17845,19 @@ climbers:
     fa: true
     climbing_history_climb_id: 6728
   - discipline: sport
-    route: Človek Ne Jezi Se L2
-    grade: 8c+
-    year: 2025
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 4436
-  - discipline: sport
     route: Histerija
     grade: 8c+
     year: 2025
     style: redpoint
     fa: false
     climbing_history_climb_id: 2502
+  - discipline: sport
+    route: Človek Ne Jezi Se L2
+    grade: 8c+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 4436
   - discipline: sport
     route: Ultimate Sacrifice
     grade: 8c+
@@ -17387,19 +17880,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 3955
   - discipline: sport
-    route: Trofeo dell’Adriatico
-    grade: 9a+
-    year: 2024
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 1798
-  - discipline: sport
     route: Bombardino
     grade: 9a+
     year: 2024
     style: redpoint
     fa: false
     climbing_history_climb_id: 1866
+  - discipline: sport
+    route: Trofeo dell’Adriatico
+    grade: 9a+
+    year: 2024
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1798
   - discipline: sport
     route: Prima Classe
     grade: 9a
@@ -17600,6 +18093,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 7646
   - discipline: sport
+    route: Reisen til Ixtlan
+    grade: 9a
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 4680
+  - discipline: sport
     route: Be My Guest
     grade: 8c+
     year: 2026
@@ -17750,13 +18250,6 @@ climbers:
     fa: false
     climbing_history_climb_id: 4038
   - discipline: boulder
-    route: Gateway
-    grade: 8C
-    year: 2026
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 2632
-  - discipline: boulder
     route: The Phoenix
     grade: 8B+
     year: 2026
@@ -17770,6 +18263,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 2753
+  - discipline: boulder
+    route: Gateway
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2632
   - discipline: boulder
     route: Creature from the Black Lagoon
     grade: 8C+
@@ -17841,41 +18341,6 @@ climbers:
     fa: false
     climbing_history_climb_id: 3911
   - discipline: boulder
-    route: Sinawav
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 1751
-  - discipline: boulder
-    route: Mirror Reality
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3464
-  - discipline: boulder
-    route: White Noise
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 845
-  - discipline: boulder
-    route: When Life Gives You Lemons Low
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3921
-  - discipline: boulder
-    route: Aslan
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3905
-  - discipline: boulder
     route: Yellow Cake
     grade: 8B+
     year: null
@@ -17890,6 +18355,34 @@ climbers:
     fa: false
     climbing_history_climb_id: 4383
   - discipline: boulder
+    route: When Life Gives You Lemons Low
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3921
+  - discipline: boulder
+    route: Sinawav
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1751
+  - discipline: boulder
+    route: White Noise
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 845
+  - discipline: boulder
+    route: Mirror Reality
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3464
+  - discipline: boulder
     route: Mind to Motion
     grade: 8B+
     year: null
@@ -17903,6 +18396,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 1683
+  - discipline: boulder
+    route: Aslan
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3905
 - name: Loïc Zehani
   climbing_history_id: 594
   sends:
@@ -18011,13 +18511,58 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 776
+- name: Luca Bana
+  climbing_history_id: 1866
+  sends:
+  - discipline: sport
+    route: Grandmaster
+    grade: 9b
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8652
+  - discipline: sport
+    route: Tropico del Capricorno
+    grade: 9a+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 7692
+  - discipline: sport
+    route: The Master
+    grade: 9a+
+    year: 2025
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 6314
+  - discipline: sport
+    route: Super Crackinette
+    grade: 9a+
+    year: 2024
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 464
+  - discipline: sport
+    route: A Present For the Future
+    grade: 9a
+    year: 2024
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3290
+  - discipline: sport
+    route: Sledgehammer
+    grade: 8c+
+    year: 2020
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 4527
 - name: Luca Rinaldi
   climbing_history_id: 781
   sends:
   - discipline: boulder
     route: Power of Now
     grade: 8B+
-    year: 2021
+    year: 2020
     style: redpoint
     fa: false
     climbing_history_climb_id: 105
@@ -18119,6 +18664,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 2246
   - discipline: boulder
+    route: Purring Puma
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 6280
+  - discipline: boulder
     route: Anam Cara Low
     grade: 8C
     year: 2024
@@ -18156,6 +18708,20 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 4334
+  - discipline: boulder
+    route: Defying Gravity
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1157
+  - discipline: boulder
+    route: The Nest
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 851
   - discipline: boulder
     route: Sleepwalker
     grade: 8C
@@ -18197,7 +18763,7 @@ climbers:
   - discipline: boulder
     route: The Big Island
     grade: 8C
-    year: 2023
+    year: 2022
     style: redpoint
     fa: false
     climbing_history_climb_id: 109
@@ -18420,6 +18986,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 2811
+  - discipline: boulder
+    route: Ankokumaru
+    grade: 8B+
+    year: 2018
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8708
   - discipline: boulder
     route: Utsushiyo
     grade: 8B+
@@ -18998,6 +19571,13 @@ climbers:
     style: redpoint
     fa: true
     climbing_history_climb_id: 4133
+  - discipline: boulder
+    route: Zlatý Drak SD
+    grade: 8B+
+    year: 2009
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8662
 - name: Martin Tekles
   climbing_history_id: 1711
   sends:
@@ -19400,6 +19980,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 5286
   - discipline: boulder
+    route: Supernormal
+    grade: 8B+
+    year: 2017
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8717
+  - discipline: boulder
     route: Jade
     grade: 8B+
     year: 2017
@@ -19420,6 +20007,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 842
+  - discipline: boulder
+    route: Writhe and Shine
+    grade: 8B+
+    year: 2015
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8674
   - discipline: boulder
     route: Never Say Never
     grade: 8B+
@@ -19449,6 +20043,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 150
   - discipline: boulder
+    route: No Additives (Post Break)
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3900
+  - discipline: boulder
     route: Mind to Motion
     grade: 8B+
     year: null
@@ -19462,13 +20063,72 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 3670
+- name: Matthew Mendes
+  climbing_history_id: 2598
+  sends:
   - discipline: boulder
-    route: No Additives (Post Break)
-    grade: 8B+
-    year: null
+    route: Realm of Tor’ment
+    grade: 9A
+    year: 2026
     style: redpoint
     fa: false
-    climbing_history_climb_id: 3900
+    climbing_history_climb_id: 5246
+  - discipline: boulder
+    route: Trance
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1940
+  - discipline: boulder
+    route: John’s Problem
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 7344
+  - discipline: boulder
+    route: Superman SDS
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 142
+  - discipline: boulder
+    route: Dandelion Mind
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 406
+  - discipline: boulder
+    route: Last Wave Goodbye sit
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3534
+  - discipline: boulder
+    route: Gaston LeGume
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2720
+  - discipline: boulder
+    route: Bewilderness
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 125
+  - discipline: boulder
+    route: The Long Night
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 5648
 - name: Matty Hong
   climbing_history_id: 511
   sends:
@@ -19528,6 +20188,30 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 1146
+- name: Mattéo Soulé
+  climbing_history_id: 1771
+  sends:
+  - discipline: sport
+    route: La Planta de Shiva
+    grade: 9b
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 492
+  - discipline: sport
+    route: La Guerre des Wolfs
+    grade: 9a+
+    year: 2023
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 2951
+  - discipline: sport
+    route: Dieu Merci
+    grade: 8c+
+    year: 2020
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8370
 - name: Max Bertone
   climbing_history_id: 1648
   sends:
@@ -19586,6 +20270,13 @@ climbers:
 - name: Max Milne
   climbing_history_id: 223
   sends:
+  - discipline: boulder
+    route: Bultitude
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3352
   - discipline: boulder
     route: Forgotten Gem
     grade: 8C
@@ -19702,19 +20393,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 109
   - discipline: boulder
-    route: The Reckoning
-    grade: 8B+
-    year: 2024
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3480
-  - discipline: boulder
     route: Deadlift
     grade: 8B+
     year: 2024
     style: redpoint
     fa: false
     climbing_history_climb_id: 2727
+  - discipline: boulder
+    route: The Reckoning
+    grade: 8B+
+    year: 2024
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3480
   - discipline: boulder
     route: Power of Now
     grade: 8B+
@@ -19782,13 +20473,6 @@ climbers:
     fa: true
     climbing_history_climb_id: 8296
   - discipline: boulder
-    route: Shakey Warrior
-    grade: 8B+
-    year: 2026
-    style: flash
-    fa: false
-    climbing_history_climb_id: 5574
-  - discipline: boulder
     route: Trieste Low
     grade: 8B+
     year: 2026
@@ -19831,6 +20515,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 6203
   - discipline: boulder
+    route: Shakey Warrior
+    grade: 8B+
+    year: 2025
+    style: flash
+    fa: false
+    climbing_history_climb_id: 5574
+  - discipline: boulder
     route: Graceland
     grade: 8B+
     year: 2024
@@ -19844,6 +20535,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 1114
+  - discipline: sport
+    route: Tornado
+    grade: 8c+
+    year: 2018
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8658
   - discipline: boulder
     route: La Grosse Tarlouze
     grade: 8C
@@ -19953,19 +20651,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 514
   - discipline: sport
-    route: Era Vella
-    grade: 9a
-    year: 2023
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 47
-  - discipline: sport
     route: Victimes del Futur
     grade: 9a
     year: 2023
     style: redpoint
     fa: false
     climbing_history_climb_id: 1476
+  - discipline: sport
+    route: Era Vella
+    grade: 9a
+    year: 2023
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 47
   - discipline: boulder
     route: New Base Line
     grade: 8B+
@@ -20046,6 +20744,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 1547
+  - discipline: boulder
+    route: Shakey Warrior
+    grade: 8B+
+    year: 2022
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 5574
   - discipline: boulder
     route: Cosmic Artifact
     grade: 8B+
@@ -20471,19 +21176,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 107
   - discipline: boulder
-    route: Believe in Two
-    grade: 8B+
-    year: 2016
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3368
-  - discipline: boulder
     route: Mind Games
     grade: 8B+
     year: 2016
     style: redpoint
     fa: true
     climbing_history_climb_id: 6608
+  - discipline: boulder
+    route: Rule of Thumb
+    grade: 8B+
+    year: 2016
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 6609
   - discipline: boulder
     route: Get Railed
     grade: 8B+
@@ -20492,12 +21197,12 @@ climbers:
     fa: true
     climbing_history_climb_id: 2667
   - discipline: boulder
-    route: Rule of Thumb
+    route: Believe in Two
     grade: 8B+
     year: 2016
     style: redpoint
-    fa: true
-    climbing_history_climb_id: 6609
+    fa: false
+    climbing_history_climb_id: 3368
   - discipline: boulder
     route: Trieste Low
     grade: 8B+
@@ -20527,19 +21232,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 2653
   - discipline: boulder
-    route: Emotional Landscapes (Pre-Break)
-    grade: 8C
-    year: 2015
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3105
-  - discipline: boulder
     route: Road Sweet Home
     grade: 8C
     year: 2015
     style: redpoint
     fa: true
     climbing_history_climb_id: 6611
+  - discipline: boulder
+    route: Emotional Landscapes (Pre-Break)
+    grade: 8C
+    year: 2015
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3105
   - discipline: boulder
     route: The Nest
     grade: 8C
@@ -20681,19 +21386,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 837
   - discipline: boulder
-    route: Off the Wagon
-    grade: 8B+
-    year: 2013
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 1146
-  - discipline: boulder
     route: Modified Limited Rampage
     grade: 8B+
     year: 2013
     style: redpoint
     fa: true
     climbing_history_climb_id: 7458
+  - discipline: boulder
+    route: Off the Wagon
+    grade: 8B+
+    year: 2013
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 1146
   - discipline: boulder
     route: Entlinge
     grade: 8B+
@@ -21067,6 +21772,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 3673
+  - discipline: boulder
+    route: Esperanza
+    grade: 8B+
+    year: 2017
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1156
 - name: Nathaniel Coleman
   climbing_history_id: 979
   sends:
@@ -21308,19 +22020,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 1041
   - discipline: boulder
-    route: Aeropressing
-    grade: 8B+
-    year: 2025
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 3253
-  - discipline: boulder
     route: Monk Life
     grade: 8B+
     year: 2025
     style: redpoint
     fa: false
     climbing_history_climb_id: 117
+  - discipline: boulder
+    route: Aeropressing
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 3253
   - discipline: boulder
     route: La Toupie Carnivore (assis)
     grade: 8B+
@@ -21336,19 +22048,19 @@ climbers:
     fa: true
     climbing_history_climb_id: 6260
   - discipline: boulder
-    route: Star Power
-    grade: 8B+
-    year: 2024
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 428
-  - discipline: boulder
     route: Bombadil
     grade: 8B+
     year: 2024
     style: redpoint
     fa: false
     climbing_history_climb_id: 131
+  - discipline: boulder
+    route: Star Power
+    grade: 8B+
+    year: 2024
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 428
   - discipline: boulder
     route: Hōtō
     grade: 8B+
@@ -21462,13 +22174,6 @@ climbers:
     fa: false
     climbing_history_climb_id: 4293
   - discipline: boulder
-    route: The Big Island
-    grade: 8C
-    year: 2016
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 109
-  - discipline: boulder
     route: Biotronic
     grade: 8B+
     year: 2016
@@ -21482,6 +22187,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 5448
+  - discipline: boulder
+    route: The Big Island
+    grade: 8C
+    year: 2015
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 109
   - discipline: boulder
     route: Ziqqurat
     grade: 8C
@@ -21818,19 +22530,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 1157
   - discipline: boulder
-    route: Big G
-    grade: 8B+
-    year: 2026
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 5983
-  - discipline: boulder
     route: Hazel Grace
     grade: 8B+
     year: 2026
     style: redpoint
     fa: false
     climbing_history_climb_id: 1138
+  - discipline: boulder
+    route: Big G
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 5983
   - discipline: boulder
     route: Mount Doom
     grade: 9A
@@ -21922,6 +22634,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 146
+  - discipline: boulder
+    route: New Base Line
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 123
   - discipline: boulder
     route: Unison
     grade: 8C
@@ -22107,19 +22826,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 1971
   - discipline: boulder
-    route: Gateway
-    grade: 8C
-    year: 2026
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 2632
-  - discipline: boulder
     route: Zazen
     grade: 8C
     year: 2026
     style: redpoint
     fa: false
     climbing_history_climb_id: 3551
+  - discipline: boulder
+    route: Gateway
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2632
   - discipline: boulder
     route: Back From the Dead
     grade: 8B+
@@ -22543,6 +23262,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 106
   - discipline: boulder
+    route: Scavengers Reign Low
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8687
+  - discipline: boulder
     route: Hypnotized Minds
     grade: 8C+
     year: 2025
@@ -22880,6 +23606,13 @@ climbers:
     style: redpoint
     fa: true
     climbing_history_climb_id: 2214
+  - discipline: boulder
+    route: Black Eagle (assis)
+    grade: 8B+
+    year: 2023
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1143
   - discipline: sport
     route: Legacy
     grade: 9a
@@ -22895,12 +23628,26 @@ climbers:
     fa: true
     climbing_history_climb_id: 3897
   - discipline: boulder
+    route: Crook by the Book
+    grade: 8B+
+    year: 2022
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8711
+  - discipline: boulder
     route: Menage a Trois
     grade: 8B+
     year: 2022
     style: redpoint
     fa: false
     climbing_history_climb_id: 3622
+  - discipline: boulder
+    route: Get Railed
+    grade: 8B+
+    year: 2022
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2667
   - discipline: boulder
     route: The Dictator
     grade: 8B+
@@ -22930,6 +23677,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 1095
   - discipline: boulder
+    route: Yellow Diamonds (post break)
+    grade: 8B+
+    year: 2020
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8714
+  - discipline: boulder
     route: Momentum
     grade: 8B+
     year: 2020
@@ -22943,6 +23697,13 @@ climbers:
     style: redpoint
     fa: true
     climbing_history_climb_id: 4753
+  - discipline: boulder
+    route: Bonsai
+    grade: 8B+
+    year: 2019
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8716
   - discipline: boulder
     route: Seventh Circle
     grade: 8B+
@@ -22958,7 +23719,7 @@ climbers:
     fa: true
     climbing_history_climb_id: 1653
   - discipline: boulder
-    route: Pirate's Code
+    route: The Pirate's Code
     grade: 8C
     year: 2018
     style: redpoint
@@ -22985,6 +23746,20 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 6610
+  - discipline: boulder
+    route: Shakey Warrior
+    grade: 8B+
+    year: 2018
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 5574
+  - discipline: boulder
+    route: Supernormal
+    grade: 8B+
+    year: 2018
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8717
   - discipline: boulder
     route: The House of Doom
     grade: 8B+
@@ -23083,6 +23858,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 3254
+  - discipline: boulder
+    route: Gliese 581
+    grade: 8B+
+    year: 2015
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 6370
   - discipline: boulder
     route: In The Depths of Solitude
     grade: 8C
@@ -23216,6 +23998,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 3464
+  - discipline: boulder
+    route: Oliphant's Dawn
+    grade: 8B+
+    year: 2012
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 508
   - discipline: boulder
     route: Trip Hop
     grade: 8C
@@ -23385,19 +24174,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 3945
   - discipline: boulder
-    route: Wood Grain Grippin'
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3933
-  - discipline: boulder
     route: The French Connection
     grade: 8B+
     year: null
     style: redpoint
     fa: false
     climbing_history_climb_id: 3903
+  - discipline: boulder
+    route: Wood Grain Grippin'
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3933
 - name: Pepa Šindel
   climbing_history_id: 2265
   sends:
@@ -23422,6 +24211,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 8028
+  - discipline: sport
+    route: RataChuj
+    grade: 9a+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8670
   - discipline: sport
     route: Maitre Vauban und der Basilisk
     grade: 9a
@@ -23621,6 +24417,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 3580
   - discipline: boulder
+    route: Tierrany
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1127
+  - discipline: boulder
     route: Permanent Midnight Low
     grade: 8C+
     year: 2025
@@ -23771,6 +24574,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 1416
   - discipline: boulder
+    route: Zlatý Drak SD
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8662
+  - discipline: boulder
     route: The Saifa
     grade: 8B+
     year: 2025
@@ -23784,6 +24594,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 103
+  - discipline: boulder
+    route: Shakey Warrior
+    grade: 8B+
+    year: 2024
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 5574
   - discipline: boulder
     route: Off the Wagon
     grade: 8B+
@@ -24031,6 +24848,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 1778
+  - discipline: boulder
+    route: Terra Firma
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8698
   - discipline: boulder
     route: Cryolite
     grade: 8C
@@ -24374,6 +25198,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 4158
   - discipline: boulder
+    route: Return of the Sleepwalker
+    grade: 9A
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1116
+  - discipline: boulder
     route: Tanpopo
     grade: 8C+
     year: 2026
@@ -24493,19 +25324,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 6734
   - discipline: boulder
-    route: Bailout
-    grade: 8B+
-    year: 2025
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 6360
-  - discipline: boulder
     route: Phenomena
     grade: 8B+
     year: 2025
     style: redpoint
     fa: false
     climbing_history_climb_id: 2269
+  - discipline: boulder
+    route: Bailout
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 6360
   - discipline: boulder
     route: Gakidō
     grade: 8B+
@@ -24805,12 +25636,33 @@ climbers:
   climbing_history_id: 673
   sends:
   - discipline: boulder
-    route: Prethem
-    grade: 8B+
+    route: Alphane
+    grade: 9A
     year: 2026
     style: redpoint
     fa: false
-    climbing_history_climb_id: 6389
+    climbing_history_climb_id: 1919
+  - discipline: boulder
+    route: Off the Wagon Low
+    grade: 8C+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 830
+  - discipline: boulder
+    route: Return of the Dreamtime
+    grade: 8C+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2380
+  - discipline: boulder
+    route: 4-Low
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1145
   - discipline: boulder
     route: Emotion
     grade: 8B+
@@ -24818,6 +25670,27 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 3247
+  - discipline: boulder
+    route: Prethem
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 6389
+  - discipline: boulder
+    route: Ninja Skills
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2195
+  - discipline: boulder
+    route: What's Up Are You Down?
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3440
   - discipline: boulder
     route: Return of the Sleepwalker
     grade: 9A
@@ -25028,6 +25901,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 6394
+  - discipline: boulder
+    route: Ankokumaru
+    grade: 8B+
+    year: 2019
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8708
   - discipline: boulder
     route: Mirror Reality
     grade: 8B+
@@ -25416,19 +26296,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 837
   - discipline: boulder
-    route: Child of Hell
-    grade: 8C
-    year: 2025
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 2115
-  - discipline: boulder
     route: Big Nose
     grade: 8C
     year: 2025
     style: redpoint
     fa: false
     climbing_history_climb_id: 3698
+  - discipline: boulder
+    route: Child of Hell
+    grade: 8C
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2115
   - discipline: boulder
     route: Brain Rot
     grade: 8C
@@ -25657,6 +26537,13 @@ climbers:
   climbing_history_id: 2127
   sends:
   - discipline: boulder
+    route: White Noise
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 845
+  - discipline: boulder
     route: Domestic Cat
     grade: 8B+
     year: 2025
@@ -25711,6 +26598,20 @@ climbers:
 - name: Sean Bailey
   climbing_history_id: 980
   sends:
+  - discipline: sport
+    route: Wonka Vision
+    grade: 9b+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 2993
+  - discipline: sport
+    route: Odyssey
+    grade: 9a+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 5390
   - discipline: boulder
     route: From Dirt Grows the Flowers
     grade: 8C
@@ -25733,19 +26634,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 2596
   - discipline: boulder
-    route: Mystic Stylez
-    grade: 8B+
-    year: 2025
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 146
-  - discipline: boulder
     route: New Base Line
     grade: 8B+
     year: 2025
     style: redpoint
     fa: false
     climbing_history_climb_id: 123
+  - discipline: boulder
+    route: Mystic Stylez
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 146
   - discipline: boulder
     route: Shaolin
     grade: 9A
@@ -25775,19 +26676,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 1691
   - discipline: boulder
-    route: The Doors of Perception
-    grade: 8C
-    year: 2024
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 2928
-  - discipline: boulder
     route: Lucid Dreaming
     grade: 8C
     year: 2024
     style: redpoint
     fa: false
     climbing_history_climb_id: 715
+  - discipline: boulder
+    route: The Doors of Perception
+    grade: 8C
+    year: 2024
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 2928
   - discipline: boulder
     route: Eye in the Sky
     grade: 8C
@@ -25967,6 +26868,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 1434
   - discipline: sport
+    route: Silent Menace
+    grade: 8c+
+    year: 2005
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8567
+  - discipline: sport
     route: Superman
     grade: 8c+
     year: 2004
@@ -25977,19 +26885,19 @@ climbers:
   climbing_history_id: 496
   sends:
   - discipline: sport
-    route: Vidra la Vida
-    grade: 9b
-    year: 2026
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 5308
-  - discipline: sport
     route: El Gran Cabrón
     grade: 9b
     year: 2026
     style: redpoint
     fa: true
     climbing_history_climb_id: 4716
+  - discipline: sport
+    route: Vidra la Vida
+    grade: 9b
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 5308
   - discipline: sport
     route: Le Chant des Muses
     grade: 9b
@@ -26005,19 +26913,19 @@ climbers:
     fa: true
     climbing_history_climb_id: 7825
   - discipline: sport
-    route: White Snake
-    grade: 9a
-    year: 2026
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 6029
-  - discipline: sport
     route: Passaaat
     grade: 9a
     year: 2026
     style: redpoint
     fa: false
     climbing_history_climb_id: 6027
+  - discipline: sport
+    route: White Snake
+    grade: 9a
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 6029
   - discipline: sport
     route: Nid de Fadas
     grade: 9a
@@ -26173,19 +27081,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 489
   - discipline: sport
-    route: Hugh
-    grade: 9a
-    year: 2021
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 46
-  - discipline: sport
     route: De L'Autre Côté du Ciel
     grade: 9a
     year: 2021
     style: redpoint
     fa: false
     climbing_history_climb_id: 853
+  - discipline: sport
+    route: Hugh
+    grade: 9a
+    year: 2021
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 46
   - discipline: sport
     route: Beyond Integral
     grade: 9b
@@ -26385,6 +27293,13 @@ climbers:
     style: redpoint
     fa: true
     climbing_history_climb_id: 2795
+  - discipline: boulder
+    route: Shakey Warrior
+    grade: 8B+
+    year: 2021
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 5574
 - name: Sergii Topishko
   climbing_history_id: 1198
   sends:
@@ -26402,6 +27317,44 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 1149
+- name: Sergio San Martín Fernandez
+  climbing_history_id: 4328
+  sends:
+  - discipline: sport
+    route: La Planta de Shiva
+    grade: 9b
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 492
+  - discipline: sport
+    route: Las Meninas R2
+    grade: 9a+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1261
+  - discipline: sport
+    route: Mona Lisa Integral
+    grade: 9a+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 4362
+  - discipline: sport
+    route: Era Vella
+    grade: 9a
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 47
+  - discipline: sport
+    route: Las Meninas R1
+    grade: 9a
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2057
 - name: Shawn Raboutou
   climbing_history_id: 671
   sends:
@@ -26637,19 +27590,19 @@ climbers:
     fa: true
     climbing_history_climb_id: 1998
   - discipline: boulder
-    route: Monkey Wedding
-    grade: 8C
-    year: 2016
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 107
-  - discipline: boulder
     route: Spray of Light
     grade: 8C
     year: 2016
     style: redpoint
     fa: false
     climbing_history_climb_id: 103
+  - discipline: boulder
+    route: Monkey Wedding
+    grade: 8C
+    year: 2016
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 107
   - discipline: boulder
     route: Fallen Angel
     grade: 8C
@@ -26682,19 +27635,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 5362
   - discipline: boulder
-    route: In Search of Time Lost
-    grade: 8C
-    year: 2025
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3365
-  - discipline: boulder
     route: Brain Rot
     grade: 8C
     year: 2025
     style: redpoint
     fa: false
     climbing_history_climb_id: 5187
+  - discipline: boulder
+    route: In Search of Time Lost
+    grade: 8C
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3365
   - discipline: boulder
     route: Defying Gravity
     grade: 8C
@@ -26888,19 +27841,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 2847
   - discipline: boulder
-    route: Gateway
-    grade: 8C
-    year: 2026
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 2632
-  - discipline: boulder
     route: Ego Death
     grade: 8B+
     year: 2026
     style: redpoint
     fa: false
     climbing_history_climb_id: 2753
+  - discipline: boulder
+    route: Gateway
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2632
   - discipline: boulder
     route: Ephyra
     grade: 8C+
@@ -27052,19 +28005,19 @@ climbers:
     fa: true
     climbing_history_climb_id: 3533
   - discipline: boulder
-    route: Tartarus
-    grade: 8B+
-    year: 2024
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3997
-  - discipline: boulder
     route: Tartarus Left
     grade: 8B+
     year: 2024
     style: redpoint
     fa: true
     climbing_history_climb_id: 4003
+  - discipline: boulder
+    route: Tartarus
+    grade: 8B+
+    year: 2024
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3997
   - discipline: boulder
     route: Poseidon's Wrath
     grade: 8C
@@ -27291,6 +28244,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 684
+  - discipline: boulder
+    route: Oliphant's Dawn
+    grade: 8B+
+    year: 2019
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 508
 - name: Stefano Carnati
   climbing_history_id: 1558
   sends:
@@ -27301,6 +28261,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 8474
+  - discipline: sport
+    route: Never Land 2554
+    grade: 9a+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8681
   - discipline: boulder
     route: Ninja Skills
     grade: 8B+
@@ -28158,12 +29125,12 @@ climbers:
     fa: false
     climbing_history_climb_id: 1145
   - discipline: boulder
-    route: 4-Low
+    route: Roadkill
     grade: 8C
     year: 2026
     style: redpoint
     fa: false
-    climbing_history_climb_id: 1145
+    climbing_history_climb_id: 1715
   - discipline: boulder
     route: Fight Club
     grade: 8B+
@@ -28318,6 +29285,86 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 1760
+- name: Taein Kim
+  climbing_history_id: 3520
+  sends:
+  - discipline: boulder
+    route: Return of the Dreamtime
+    grade: 8C+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2380
+  - discipline: boulder
+    route: Gargantua
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 6734
+  - discipline: boulder
+    route: Dreamtime
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1139
+  - discipline: boulder
+    route: Asagimadara
+    grade: 8C
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1555
+  - discipline: boulder
+    route: Monkey Wedding
+    grade: 8C
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 107
+  - discipline: boulder
+    route: Minerva
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 7276
+  - discipline: boulder
+    route: Hōtō
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 4270
+  - discipline: boulder
+    route: Wacko
+    grade: 8B+
+    year: 2024
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 6444
+  - discipline: boulder
+    route: Menage a Trois
+    grade: 8B+
+    year: 2024
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3622
+  - discipline: boulder
+    route: Rumble
+    grade: 8C
+    year: 2023
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 7149
+  - discipline: boulder
+    route: Takaki Mikura SD
+    grade: 8B+
+    year: 2023
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 6362
 - name: Tamas Zupan
   climbing_history_id: 2470
   sends:
@@ -28437,19 +29484,19 @@ climbers:
     fa: true
     climbing_history_climb_id: 3380
   - discipline: sport
-    route: Amicalement Blues
-    grade: 9a
-    year: 2024
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 8033
-  - discipline: sport
     route: Le Cadafist
     grade: 9a
     year: 2024
     style: redpoint
     fa: false
     climbing_history_climb_id: 1107
+  - discipline: sport
+    route: Amicalement Blues
+    grade: 9a
+    year: 2024
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8033
   - discipline: sport
     route: Brouncha
     grade: 9a
@@ -28502,6 +29549,13 @@ climbers:
 - name: Tanner Bauer
   climbing_history_id: 2118
   sends:
+  - discipline: boulder
+    route: Up In Smoke
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3103
   - discipline: boulder
     route: Mr Meneer
     grade: 8B+
@@ -28573,13 +29627,6 @@ climbers:
     fa: false
     climbing_history_climb_id: 1751
   - discipline: boulder
-    route: Up In Smoke
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3103
-  - discipline: boulder
     route: Hello Kitty SDS
     grade: 8B+
     year: null
@@ -28599,6 +29646,13 @@ climbers:
 - name: Taylor McNeill
   climbing_history_id: 977
   sends:
+  - discipline: boulder
+    route: Loved by Few Hated by Many Low
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8671
   - discipline: boulder
     route: Theatre of Blood
     grade: 8C
@@ -28816,19 +29870,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 3158
   - discipline: boulder
-    route: El Elegido
-    grade: 8B+
-    year: 2025
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 1768
-  - discipline: boulder
     route: Lost Generation
     grade: 8B+
     year: 2025
     style: redpoint
     fa: false
     climbing_history_climb_id: 3353
+  - discipline: boulder
+    route: El Elegido
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1768
   - discipline: boulder
     route: Coppa Bombastico
     grade: 8B+
@@ -28837,19 +29891,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 4809
   - discipline: boulder
-    route: Sigma
-    grade: 8B+
-    year: 2025
-    style: redpoint
-    fa: true
-    climbing_history_climb_id: 6256
-  - discipline: boulder
     route: Frozen Witch Broth
     grade: 8B+
     year: 2025
     style: redpoint
     fa: true
     climbing_history_climb_id: 5413
+  - discipline: boulder
+    route: Sigma
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 6256
   - discipline: boulder
     route: Tsunami
     grade: 8C+
@@ -28998,19 +30052,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 145
   - discipline: boulder
-    route: Get Railed
-    grade: 8B+
-    year: null
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 2667
-  - discipline: boulder
     route: Master and Cifuentes
     grade: 8B+
     year: null
     style: redpoint
     fa: false
     climbing_history_climb_id: 467
+  - discipline: boulder
+    route: Get Railed
+    grade: 8B+
+    year: null
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2667
   - discipline: boulder
     route: Nausicaä
     grade: 8B+
@@ -29296,6 +30350,13 @@ climbers:
 - name: Tomoa Narasaki
   climbing_history_id: 672
   sends:
+  - discipline: boulder
+    route: Vanitas
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1722
   - discipline: boulder
     route: Ashuradō
     grade: 8C
@@ -29704,6 +30765,121 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 138
+- name: Tyler Thompson
+  climbing_history_id: 1623
+  sends:
+  - discipline: sport
+    route: Jumbo Love
+    grade: 9b
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 490
+  - discipline: sport
+    route: La Rambla
+    grade: 9a+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 514
+  - discipline: sport
+    route: Martial Law
+    grade: 9a+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2579
+  - discipline: sport
+    route: Kinder Cakes
+    grade: 9a+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1534
+  - discipline: sport
+    route: One Hundred Proof
+    grade: 9a
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2169
+  - discipline: sport
+    route: La Reina Mora
+    grade: 9a
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1795
+  - discipline: sport
+    route: Death of Villains
+    grade: 9a+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3242
+  - discipline: sport
+    route: Lion's Share
+    grade: 9a
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 5320
+  - discipline: sport
+    route: Moonshine
+    grade: 9a
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 6015
+  - discipline: sport
+    route: Mutation
+    grade: 9a
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8563
+  - discipline: sport
+    route: Resisting Arrest
+    grade: 9a
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2103
+  - discipline: sport
+    route: Southern Smoke Direct
+    grade: 9a
+    year: 2024
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1197
+  - discipline: sport
+    route: Full Metal Brisket
+    grade: 9a+
+    year: 2023
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2578
+  - discipline: sport
+    route: Bone Tomahawk
+    grade: 9a+
+    year: 2023
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2104
+  - discipline: sport
+    route: Life of Villains
+    grade: 9a
+    year: 2023
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2880
+  - discipline: sport
+    route: The Golden Ticket
+    grade: 8c+
+    year: 2023
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1333
 - name: Vadim Timonov
   climbing_history_id: 837
   sends:
@@ -29806,6 +30982,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 7920
   - discipline: boulder
+    route: Shakey Warrior
+    grade: 8B+
+    year: 2021
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 5574
+  - discipline: boulder
     route: Focus Failed
     grade: 8C
     year: 2020
@@ -29903,6 +31086,89 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 1714
+- name: Vance Stanfield
+  climbing_history_id: 2404
+  sends:
+  - discipline: boulder
+    route: The Halo Effect
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8636
+  - discipline: boulder
+    route: Blood Eagle
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 8359
+  - discipline: boulder
+    route: Breaking the Wheel
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3889
+  - discipline: boulder
+    route: The Mantra
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 4262
+  - discipline: boulder
+    route: Writhe and Shine
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8674
+  - discipline: boulder
+    route: Transience
+    grade: 8B+
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3936
+  - discipline: boulder
+    route: White Pony
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 5556
+  - discipline: boulder
+    route: Murder Mitten
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 6022
+  - discipline: boulder
+    route: Paper Halo
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: true
+    climbing_history_climb_id: 6613
+  - discipline: boulder
+    route: Arachnobatics
+    grade: 8B+
+    year: 2024
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 4854
+- name: Wang Bingtang
+  climbing_history_id: 5069
+  sends:
+  - discipline: sport
+    route: El Gran Cabrón
+    grade: 9b
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 4716
 - name: Will Bosi
   climbing_history_id: 132
   sends:
@@ -30005,19 +31271,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 2485
   - discipline: boulder
-    route: Ninjutsu
-    grade: 8B+
-    year: 2025
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 3364
-  - discipline: boulder
     route: Axinite
     grade: 8B+
     year: 2025
     style: redpoint
     fa: false
     climbing_history_climb_id: 5180
+  - discipline: boulder
+    route: Ninjutsu
+    grade: 8B+
+    year: 2025
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3364
   - discipline: boulder
     route: Space Cadet
     grade: 8B+
@@ -30530,19 +31796,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 1138
   - discipline: boulder
-    route: Gepresster Hase
-    grade: 8B+
-    year: 2021
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 1519
-  - discipline: boulder
     route: Highlander
     grade: 8B+
     year: 2021
     style: redpoint
     fa: false
     climbing_history_climb_id: 1518
+  - discipline: boulder
+    route: Gepresster Hase
+    grade: 8B+
+    year: 2021
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1519
   - discipline: boulder
     route: Scarred For Life
     grade: 8B+
@@ -30693,6 +31959,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 2736
+  - discipline: boulder
+    route: Eye in the Sky
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 3342
   - discipline: sport
     route: Excalibur
     grade: 9b+
@@ -30778,19 +32051,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 2215
   - discipline: sport
-    route: Lucifer
-    grade: 8c+
-    year: 2022
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 2881
-  - discipline: sport
     route: The Golden Ticket
     grade: 8c+
     year: 2022
     style: redpoint
     fa: false
     climbing_history_climb_id: 1333
+  - discipline: sport
+    route: Lucifer
+    grade: 8c+
+    year: 2022
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2881
   - discipline: sport
     route: Twenty Four Karats
     grade: 8c+
@@ -30861,6 +32134,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 1070
+  - discipline: sport
+    route: Geocache
+    grade: 9a
+    year: 2021
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8685
   - discipline: boulder
     route: Bügeleisen
     grade: 8B+
@@ -31130,6 +32410,13 @@ climbers:
     fa: false
     climbing_history_climb_id: 825
   - discipline: boulder
+    route: Vanitas
+    grade: 8C
+    year: 2026
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 1722
+  - discipline: boulder
     route: Fight Club
     grade: 8B+
     year: 2026
@@ -31283,6 +32570,13 @@ climbers:
     style: redpoint
     fa: false
     climbing_history_climb_id: 6498
+  - discipline: boulder
+    route: Ankokumaru
+    grade: 8B+
+    year: 2023
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 8708
   - discipline: boulder
     route: Utsushiyo
     grade: 8B+
@@ -31518,19 +32812,19 @@ climbers:
     fa: false
     climbing_history_climb_id: 2516
   - discipline: boulder
-    route: Deadlift
-    grade: 8B+
-    year: 2024
-    style: redpoint
-    fa: false
-    climbing_history_climb_id: 2727
-  - discipline: boulder
     route: Room Service Low
     grade: 8B+
     year: 2024
     style: redpoint
     fa: false
     climbing_history_climb_id: 3864
+  - discipline: boulder
+    route: Deadlift
+    grade: 8B+
+    year: 2024
+    style: redpoint
+    fa: false
+    climbing_history_climb_id: 2727
   - discipline: boulder
     route: The Kingdom
     grade: 8B+
